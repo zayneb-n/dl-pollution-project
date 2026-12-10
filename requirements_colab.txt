@@ -1,0 +1,12 @@
+# Versions tested on Google Colab (Python 3.13.18)
+imagehash==4.3.2
+joblib==1.6.0
+matplotlib==3.10.0
+missingno==0.5.2
+numpy==2.4.6
+pandas==2.2.3
+pillow==13.0.0
+pyyaml==6.0.4
+scikit-learn==1.6.1
+seaborn==0.13.2
+tensorflow==2.21.0
