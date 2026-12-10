@@ -1,0 +1,10 @@
+
+# Project-specific
+data/raw/
+data/processed/
+*.zip
+.ipynb_checkpoints/
+venv/
+webapp/media/
+webapp/db.sqlite3
+.env
