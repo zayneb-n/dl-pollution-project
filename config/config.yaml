@@ -1,0 +1,19 @@
+# Global settings shared by all notebooks and scripts
+
+# Seeds used for the 3 repeated runs of each final model
+seeds: [42, 123, 2026]
+
+# Split proportions: chronological for parts A and C, stratified by class for part B
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+
+# Direct download links (dataset pages are cited in data/README.md)
+urls:
+  air_quality: "https://archive.ics.uci.edu/static/public/360/air+quality.zip"
+  trashnet: "https://huggingface.co/datasets/garythung/trashnet/resolve/main/dataset-resized.zip"
+  beijing: "https://archive.ics.uci.edu/static/public/501/beijing+multi+site+air+quality+data.zip"
+
+# Single Beijing station used for every comparison in part C
+beijing_station: "Gucheng"
