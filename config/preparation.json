@@ -1,0 +1,69 @@
+{
+  "seed": 42,
+  "split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "air_quality": {
+    "features": [
+      "PT08.S1(CO)",
+      "PT08.S2(NMHC)",
+      "PT08.S3(NOx)",
+      "PT08.S4(NO2)",
+      "PT08.S5(O3)",
+      "T",
+      "RH",
+      "AH"
+    ],
+    "target": "CO(GT)",
+    "imputation": "median",
+    "scaling": "StandardScaler"
+  },
+  "trashnet": {
+    "classes": [
+      "cardboard",
+      "glass",
+      "metal",
+      "paper",
+      "plastic",
+      "trash"
+    ],
+    "class_to_id": {
+      "cardboard": 0,
+      "glass": 1,
+      "metal": 2,
+      "paper": 3,
+      "plastic": 4,
+      "trash": 5
+    },
+    "height": 96,
+    "width": 128,
+    "channels": 3,
+    "normalization": "division by 255",
+    "resize": "PIL bilinear RGB",
+    "grouped_stratified_folds": 20
+  },
+  "beijing": {
+    "station": "Gucheng",
+    "features": [
+      "PM2.5",
+      "PM10",
+      "SO2",
+      "NO2",
+      "CO",
+      "O3",
+      "TEMP",
+      "PRES",
+      "DEWP",
+      "RAIN",
+      "WSPM"
+    ],
+    "target": "PM2.5",
+    "history": 24,
+    "ffill_limit": 3,
+    "max_missing_per_feature": 0.25,
+    "require_last_pm25_observed": true,
+    "target_scaled": false
+  }
+}

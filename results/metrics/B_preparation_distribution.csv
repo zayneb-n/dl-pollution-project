@@ -1,0 +1,7 @@
+label,train,val,test,total
+cardboard,284,61,58,403
+glass,350,75,76,501
+metal,282,65,63,410
+paper,424,86,84,594
+plastic,332,74,76,482
+trash,99,20,18,137

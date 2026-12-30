@@ -1,0 +1,4 @@
+split,cible manquante,dernier PM2.5 absent,historique insuffisant,historique trop incomplet,ok
+train,479,132,24,1907,22002
+val,67,44,0,14,5135
+test,100,42,0,150,4968
