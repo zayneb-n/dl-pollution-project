@@ -1,0 +1,62 @@
+{
+  "modele": "CNN_augmentation",
+  "seed": 42,
+  "classes": [
+    "cardboard",
+    "glass",
+    "metal",
+    "paper",
+    "plastic",
+    "trash"
+  ],
+  "class_to_id": {
+    "cardboard": 0,
+    "glass": 1,
+    "metal": 2,
+    "paper": 3,
+    "plastic": 4,
+    "trash": 5
+  },
+  "height": 96,
+  "width": 128,
+  "channels": 3,
+  "normalisation": "pixels / 255",
+  "resize": "PIL bilinear RGB",
+  "configs": {
+    "CNN_sans_aug": false,
+    "CNN_augmentation": true
+  },
+  "filters": [
+    16,
+    32,
+    64
+  ],
+  "dense_units": 64,
+  "dropout": 0.3,
+  "class_weights_train": {
+    "0": 1.039319248826291,
+    "1": 0.8433333333333334,
+    "2": 1.0466903073286051,
+    "3": 0.6961477987421384,
+    "4": 0.8890562248995983,
+    "5": 2.9814814814814814
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "loss": "sparse_categorical_crossentropy",
+  "batch_size": 64,
+  "epochs_max": 25,
+  "patience": 5,
+  "selection": "F1 macro moyen sur validation",
+  "val_f1_macro_model": 0.5007538164671984,
+  "val_f1_macro_mean": 0.4819017325682293,
+  "meilleure_epoque": 25,
+  "parametres": 76630,
+  "tensorflow": "2.22.0",
+  "keras": "3.15.1"
+}

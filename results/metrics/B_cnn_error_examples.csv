@@ -1,0 +1,7 @@
+path,label,class_id,group,prediction,pred_id,confiance,reference_logistique
+data/raw/trashnet/dataset-resized/trash/trash65.jpg,trash,5,2461,cardboard,0,0.9261771,metal
+data/raw/trashnet/dataset-resized/glass/glass270.jpg,glass,1,591,plastic,4,0.9202491,plastic
+data/raw/trashnet/dataset-resized/glass/glass464.jpg,glass,1,806,plastic,4,0.91751784,plastic
+data/raw/trashnet/dataset-resized/metal/metal37.jpg,metal,2,1202,plastic,4,0.8799737,plastic
+data/raw/trashnet/dataset-resized/glass/glass328.jpg,glass,1,655,plastic,4,0.86259943,glass
+data/raw/trashnet/dataset-resized/glass/glass59.jpg,glass,1,857,plastic,4,0.8491635,glass
