@@ -1,0 +1,13 @@
+variable,rôle,unité,% manquant
+PM2.5,cible (à t+1) et entrée passée,µg/m³,1.84
+PM10,entrée candidate,µg/m³,1.09
+SO2,entrée candidate,µg/m³,1.45
+NO2,entrée candidate,µg/m³,1.91
+CO,entrée candidate,µg/m³,4.0
+O3,entrée candidate,µg/m³,2.08
+TEMP,entrée candidate,°C,0.15
+PRES,entrée candidate,hPa,0.14
+DEWP,entrée candidate,°C,0.15
+RAIN,entrée candidate,mm,0.12
+wd,entrée candidate,catégorielle (16 directions),0.45
+WSPM,entrée candidate,m/s,0.12

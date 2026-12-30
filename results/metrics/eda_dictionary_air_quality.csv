@@ -1,0 +1,14 @@
+variable,rôle,unité,% manquant,min,max
+CO(GT),cible,mg/m³,18.0,0.1,11.9
+PT08.S1(CO),entrée,réponse du capteur (sans unité),3.9,647.0,2040.0
+NMHC(GT),référence exclue,µg/m³,90.2,7.0,1189.0
+C6H6(GT),référence exclue,µg/m³,3.9,0.1,63.7
+PT08.S2(NMHC),entrée,réponse du capteur (sans unité),3.9,383.0,2214.0
+NOx(GT),référence exclue,ppb,17.5,2.0,1479.0
+PT08.S3(NOx),entrée,réponse du capteur (sans unité),3.9,322.0,2683.0
+NO2(GT),référence exclue,µg/m³,17.5,2.0,340.0
+PT08.S4(NO2),entrée,réponse du capteur (sans unité),3.9,551.0,2775.0
+PT08.S5(O3),entrée,réponse du capteur (sans unité),3.9,221.0,2523.0
+T,entrée,°C,3.9,-1.9,44.6
+RH,entrée,%,3.9,9.2,88.7
+AH,entrée,humidité absolue (voir fiche UCI),3.9,0.18,2.23
