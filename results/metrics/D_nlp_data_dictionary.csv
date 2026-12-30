@@ -1,0 +1,10 @@
+variable,description
+id,Identifiant unique du commentaire
+texte,Commentaire original en français
+sentiment,"Label négatif, neutre ou positif"
+theme,"Qualité de l'air, déchets ou prévision PM2.5"
+template_id,"Groupe de formulations, absent du jeu libre"
+situation_id,"Groupe de situations, absent du jeu libre"
+split,Ensemble fixé avant la modélisation
+source,Texte synthétique ou synthétique libre
+nb_mots,"Nombre de mots, pour l'exploration"

@@ -1,0 +1,28 @@
+id,texte,sentiment,theme,split,source
+free_001,"Même avec les capteurs installés, le bilan de l'air m'inquiète toujours.",negatif,qualite_air,challenge,synthetique_libre
+free_002,Les valeurs de CO montent régulièrement et je trouve ça décourageant.,negatif,qualite_air,challenge,synthetique_libre
+free_003,Je n'ai pas l'impression que les mesures de suivi s'améliorent.,negatif,qualite_air,challenge,synthetique_libre
+free_004,"La station mesure le CO, la température et l'humidité.",neutre,qualite_air,challenge,synthetique_libre
+free_005,Le fichier contient une ligne par heure pour les mesures disponibles.,neutre,qualite_air,challenge,synthetique_libre
+free_006,Le capteur près de la rue principale a été contrôlé mardi matin.,neutre,qualite_air,challenge,synthetique_libre
+free_007,Ça fait plaisir de constater que les relevés de CO ont baissé dans le quartier.,positif,qualite_air,challenge,synthetique_libre
+free_008,Enfin un suivi des capteurs que je trouve fiable et bien organisé.,positif,qualite_air,challenge,synthetique_libre
+free_009,"Je redoutais le bilan de la semaine, mais il est bien meilleur que prévu.",positif,qualite_air,challenge,synthetique_libre
+free_010,"Les bacs débordent encore, c'est vraiment pénible.",negatif,gestion_dechets,challenge,synthetique_libre
+free_011,Le papier est mélangé avec les autres déchets et personne ne corrige le problème.,negatif,gestion_dechets,challenge,synthetique_libre
+free_012,Je ne suis pas du tout convaincu par l'organisation du nouveau point de tri.,negatif,gestion_dechets,challenge,synthetique_libre
+free_013,Les cartons et les bouteilles sont déposés dans deux bacs différents.,neutre,gestion_dechets,challenge,synthetique_libre
+free_014,L'expérimentation distingue six catégories de déchets.,neutre,gestion_dechets,challenge,synthetique_libre
+free_015,Le camion de collecte passe le mercredi dans cette rue.,neutre,gestion_dechets,challenge,synthetique_libre
+free_016,"Le nouveau bac à verre est pratique, on se trompe moins au moment du tri.",positif,gestion_dechets,challenge,synthetique_libre
+free_017,"Il y a beaucoup moins de déchets mélangés depuis la nouvelle collecte, bravo.",positif,gestion_dechets,challenge,synthetique_libre
+free_018,"Je pensais que le tri du carton serait compliqué, mais ça se passe très bien.",positif,gestion_dechets,challenge,synthetique_libre
+free_019,"Le modèle a raté le pic de particules, je ne suis pas rassuré.",negatif,prevision_pm25,challenge,synthetique_libre
+free_020,"Les variations rapides sont mal anticipées, c'est dommage.",negatif,prevision_pm25,challenge,synthetique_libre
+free_021,"Je pensais que la prévision serait meilleure, mais les erreurs restent importantes.",negatif,prevision_pm25,challenge,synthetique_libre
+free_022,Le réseau reçoit les mesures des vingt-quatre dernières heures.,neutre,prevision_pm25,challenge,synthetique_libre
+free_023,La prévision et la mesure de PM2.5 figurent sur le même graphique.,neutre,prevision_pm25,challenge,synthetique_libre
+free_024,Le tableau indique l'erreur de prévision en microgrammes par mètre cube.,neutre,prevision_pm25,challenge,synthetique_libre
+free_025,"La courbe prévue suit mieux les mesures cette semaine, c'est encourageant.",positif,prevision_pm25,challenge,synthetique_libre
+free_026,"Même si les pics restent difficiles, le suivi horaire me semble plus utile qu'avant.",positif,prevision_pm25,challenge,synthetique_libre
+free_027,"Bonne surprise, la prévision d'aujourd'hui est assez proche des valeurs observées.",positif,prevision_pm25,challenge,synthetique_libre

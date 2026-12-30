@@ -1,0 +1,32 @@
+{
+  "task": "sentiment_classification",
+  "language": "fr",
+  "seed": 42,
+  "labels": [
+    "negatif",
+    "neutre",
+    "positif"
+  ],
+  "label_to_id": {
+    "negatif": 0,
+    "neutre": 1,
+    "positif": 2
+  },
+  "themes": [
+    "qualite_air",
+    "gestion_dechets",
+    "prevision_pm25"
+  ],
+  "source": "synthetic",
+  "split": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "n_main": 900,
+  "n_challenge": 27,
+  "grouped_by": [
+    "template_id",
+    "situation_id"
+  ]
+}

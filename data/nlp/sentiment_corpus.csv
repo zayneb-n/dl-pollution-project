@@ -1,0 +1,901 @@
+id,texte,sentiment,theme,template_id,situation_id,split,source,nb_mots
+nlp_0071,Le dernier bilan concernant la collecte du verre dans les commerces est plutôt alarmant.,negatif,gestion_dechets,negatif_15,gestion_dechets_12,train,synthetique,14
+nlp_0828,Le compte rendu comporte une section concernant le tri des bouteilles en verre.,neutre,gestion_dechets,neutre_03,gestion_dechets_00,test,synthetique,13
+nlp_0232,Ces données sont utilisées pour documenter la ventilation des espaces de travail.,neutre,qualite_air,neutre_04,qualite_air_03,train,synthetique,12
+nlp_0589,La situation concernant le graphique des concentrations prévues évolue dans le bon sens.,positif,prevision_pm25,positif_17,prevision_pm25_02,train,synthetique,13
+nlp_0040,"J'espérais une amélioration de la situation pour la surveillance de l'air autour des écoles, mais ce n'est pas le cas.",negatif,qualite_air,negatif_19,qualite_air_08,train,synthetique,20
+nlp_0732,Je trouve que la situation concernant les relevés à proximité du trafic s'améliore nettement.,positif,qualite_air,positif_02,qualite_air_13,val,synthetique,14
+nlp_0300,Le graphique présente les informations disponibles concernant le suivi des objets mal triés.,neutre,gestion_dechets,neutre_07,gestion_dechets_09,train,synthetique,13
+nlp_0111,Il y a encore trop de problèmes liés à la collecte du verre dans les commerces.,negatif,gestion_dechets,negatif_03,gestion_dechets_12,train,synthetique,16
+nlp_0073,Le dernier bilan concernant le traitement des déchets ménagers est plutôt alarmant.,negatif,gestion_dechets,negatif_15,gestion_dechets_04,train,synthetique,12
+nlp_0087,Le bilan concernant la gestion des emballages en plastique me laisse une impression négative.,negatif,gestion_dechets,negatif_07,gestion_dechets_02,train,synthetique,14
+nlp_0140,La situation concernant le suivi des objets mal triés me paraît loin d'être acceptable.,negatif,gestion_dechets,negatif_18,gestion_dechets_09,train,synthetique,14
+nlp_0534,On voit une vraie amélioration concernant la séparation des déchets à la source depuis le début du suivi.,positif,gestion_dechets,positif_10,gestion_dechets_13,train,synthetique,18
+nlp_0802,Je ne trouve pas que les résultats concernant la comparaison du modèle avec la dernière mesure soient convaincants.,negatif,prevision_pm25,negatif_13,prevision_pm25_14,test,synthetique,18
+nlp_0121,Je regrette le manque de progrès concernant la collecte du verre dans les commerces.,negatif,gestion_dechets,negatif_16,gestion_dechets_12,train,synthetique,14
+nlp_0712,La présentation comprend un point concernant le suivi des variations horaires de PM2.5.,neutre,prevision_pm25,neutre_16,prevision_pm25_12,val,synthetique,13
+nlp_0591,Je suis agréablement surpris par les résultats concernant la prévision horaire du PM2.5.,positif,prevision_pm25,positif_05,prevision_pm25_00,train,synthetique,13
+nlp_0169,C'est dommage que les progrès concernant le graphique des concentrations prévues soient aussi limités.,negatif,prevision_pm25,negatif_10,prevision_pm25_02,train,synthetique,14
+nlp_0423,Je trouve les initiatives concernant les relevés de CO près du boulevard rassurantes.,positif,qualite_air,positif_12,qualite_air_00,train,synthetique,13
+nlp_0448,La situation concernant les relevés de CO près du boulevard évolue dans le bon sens.,positif,qualite_air,positif_17,qualite_air_00,train,synthetique,15
+nlp_0068,La situation concernant les relevés de CO près du boulevard me paraît loin d'être acceptable.,negatif,qualite_air,negatif_18,qualite_air_00,train,synthetique,15
+nlp_0212,Les données concernant la ventilation des espaces de travail seront examinées lors de la prochaine séance.,neutre,qualite_air,neutre_18,qualite_air_03,train,synthetique,16
+nlp_0742,Les progrès constatés concernant le rangement des bacs de tri méritent d'être salués.,positif,gestion_dechets,positif_11,gestion_dechets_03,val,synthetique,13
+nlp_0689,Le rapport indique la période étudiée concernant les mesures atmosphériques près de la route.,neutre,qualite_air,neutre_10,qualite_air_04,val,synthetique,14
+nlp_0334,Le document du jour présente des informations concernant la séparation des déchets à la source.,neutre,gestion_dechets,neutre_00,gestion_dechets_13,train,synthetique,15
+nlp_0543,Le bilan concernant le traitement des déchets ménagers est prometteur malgré les difficultés restantes.,positif,gestion_dechets,positif_19,gestion_dechets_04,train,synthetique,14
+nlp_0345,L'analyse concernant le suivi des objets mal triés est présentée sans conclusion dans ce document.,neutre,gestion_dechets,neutre_19,gestion_dechets_09,train,synthetique,15
+nlp_0031,"À mon avis, les difficultés concernant la comparaison des stations de mesure deviennent inquiétantes.",negatif,qualite_air,negatif_06,qualite_air_14,train,synthetique,14
+nlp_0838,On a recensé les éléments disponibles concernant le tri des bouteilles en verre.,neutre,gestion_dechets,neutre_17,gestion_dechets_00,test,synthetique,13
+nlp_0659,Les résultats obtenus pour la récupération des emballages usagés suscitent beaucoup d'inquiétude.,negatif,gestion_dechets,negatif_17,gestion_dechets_07,val,synthetique,12
+nlp_0523,Je suis agréablement surpris par les résultats concernant le traitement des déchets ménagers.,positif,gestion_dechets,positif_05,gestion_dechets_04,train,synthetique,13
+nlp_0261,Le document du jour présente des informations concernant la comparaison des stations de mesure.,neutre,qualite_air,neutre_00,qualite_air_14,train,synthetique,14
+nlp_0757,Les progrès constatés concernant le suivi des variations horaires de PM2.5 méritent d'être salués.,positif,prevision_pm25,positif_11,prevision_pm25_12,val,synthetique,14
+nlp_0299,Le graphique présente les informations disponibles concernant la séparation des déchets à la source.,neutre,gestion_dechets,neutre_07,gestion_dechets_13,train,synthetique,14
+nlp_0532,On voit une vraie amélioration concernant la gestion des emballages en plastique depuis le début du suivi.,positif,gestion_dechets,positif_10,gestion_dechets_02,train,synthetique,17
+nlp_0616,Enfin des avancées concrètes concernant la prévision horaire du PM2.5.,positif,prevision_pm25,positif_14,prevision_pm25_00,train,synthetique,10
+nlp_0676,La comparaison concernant les mesures de gaz dans le centre-ville porte sur deux périodes.,neutre,qualite_air,neutre_14,qualite_air_06,val,synthetique,14
+nlp_0024,Les problèmes observés concernant le suivi des capteurs urbains ne semblent pas se résoudre.,negatif,qualite_air,negatif_12,qualite_air_02,train,synthetique,14
+nlp_0590,La situation concernant la surveillance des épisodes de particules évolue dans le bon sens.,positif,prevision_pm25,positif_17,prevision_pm25_03,train,synthetique,14
+nlp_0432,Le dernier bilan concernant la ventilation des espaces de travail me donne de l'espoir.,positif,qualite_air,positif_06,qualite_air_03,train,synthetique,14
+nlp_0210,La situation concernant la surveillance des épisodes de particules me paraît loin d'être acceptable.,negatif,prevision_pm25,negatif_18,prevision_pm25_03,train,synthetique,14
+nlp_0064,"On pourrait espérer mieux pour le suivi des capteurs urbains, la situation me déçoit.",negatif,qualite_air,negatif_11,qualite_air_02,train,synthetique,14
+nlp_0240,Les observations concernant la surveillance de l'air autour des écoles ont été ajoutées au tableau de suivi.,neutre,qualite_air,neutre_01,qualite_air_08,train,synthetique,17
+nlp_0371,Ces données sont utilisées pour documenter la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_04,prevision_pm25_00,train,synthetique,11
+nlp_0745,Les progrès constatés concernant le fonctionnement des points de collecte méritent d'être salués.,positif,gestion_dechets,positif_11,gestion_dechets_14,val,synthetique,13
+nlp_0653,Les résultats concernant le ramassage des déchets dans le quartier sont loin de ce que j'espérais.,negatif,gestion_dechets,negatif_04,gestion_dechets_08,val,synthetique,16
+nlp_0626,Je suis satisfait de la progression observée concernant la prévision horaire du PM2.5.,positif,prevision_pm25,positif_18,prevision_pm25_00,train,synthetique,13
+nlp_0216,Un nouveau relevé concernant la comparaison des stations de mesure a été enregistré aujourd'hui.,neutre,qualite_air,neutre_08,qualite_air_14,train,synthetique,14
+nlp_0520,La situation concernant le suivi des objets mal triés évolue dans le bon sens.,positif,gestion_dechets,positif_17,gestion_dechets_09,train,synthetique,14
+nlp_0495,Je trouve les initiatives concernant le suivi des objets mal triés rassurantes.,positif,gestion_dechets,positif_12,gestion_dechets_09,train,synthetique,12
+nlp_0833,Je note les informations disponibles concernant le tri des bouteilles en verre.,neutre,gestion_dechets,neutre_13,gestion_dechets_00,test,synthetique,12
+nlp_0454,Je suis agréablement surpris par les résultats concernant le suivi des capteurs urbains.,positif,qualite_air,positif_05,qualite_air_02,train,synthetique,13
+nlp_0353,Les données concernant le contrôle des prévisions à Gucheng seront examinées lors de la prochaine séance.,neutre,prevision_pm25,neutre_18,prevision_pm25_11,train,synthetique,16
+nlp_0550,Enfin des avancées concrètes concernant le suivi des objets mal triés.,positif,gestion_dechets,positif_14,gestion_dechets_09,train,synthetique,11
+nlp_0281,Les données concernant la collecte du verre dans les commerces seront examinées lors de la prochaine séance.,neutre,gestion_dechets,neutre_18,gestion_dechets_12,train,synthetique,17
+nlp_0248,Les informations concernant les relevés de CO près du boulevard sont regroupées dans un fichier.,neutre,qualite_air,neutre_11,qualite_air_00,train,synthetique,15
+nlp_0214,Les données concernant le suivi des capteurs urbains seront examinées lors de la prochaine séance.,neutre,qualite_air,neutre_18,qualite_air_02,train,synthetique,15
+nlp_0138,La situation concernant le traitement des déchets ménagers me paraît loin d'être acceptable.,negatif,gestion_dechets,negatif_18,gestion_dechets_04,train,synthetique,13
+nlp_0397,Un historique des observations est disponible concernant le suivi des particules fines.,neutre,prevision_pm25,neutre_15,prevision_pm25_01,train,synthetique,12
+nlp_0303,Ces données sont utilisées pour documenter le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_04,gestion_dechets_04,train,synthetique,11
+nlp_0544,Le bilan concernant la séparation des déchets à la source est prometteur malgré les difficultés restantes.,positif,gestion_dechets,positif_19,gestion_dechets_13,train,synthetique,16
+nlp_0045,Il y a encore trop de problèmes liés à la surveillance de l'air autour des écoles.,negatif,qualite_air,negatif_03,qualite_air_08,train,synthetique,16
+nlp_0391,La synthèse hebdomadaire mentionne la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_05,prevision_pm25_00,train,synthetique,9
+nlp_0740,C'est une bonne nouvelle de constater ces progrès concernant le fonctionnement des points de collecte.,positif,gestion_dechets,positif_03,gestion_dechets_14,val,synthetique,15
+nlp_0449,La situation concernant le suivi des capteurs urbains évolue dans le bon sens.,positif,qualite_air,positif_17,qualite_air_02,train,synthetique,13
+nlp_0209,La situation concernant le graphique des concentrations prévues me paraît loin d'être acceptable.,negatif,prevision_pm25,negatif_18,prevision_pm25_02,train,synthetique,13
+nlp_0199,Je ne suis pas satisfait de la situation concernant le graphique des concentrations prévues.,negatif,prevision_pm25,negatif_05,prevision_pm25_02,train,synthetique,14
+nlp_0669,Les résultats concernant le suivi des pics de concentration sont loin de ce que j'espérais.,negatif,prevision_pm25,negatif_04,prevision_pm25_08,val,synthetique,15
+nlp_0517,La situation concernant la gestion des emballages en plastique évolue dans le bon sens.,positif,gestion_dechets,positif_17,gestion_dechets_02,train,synthetique,14
+nlp_0329,Un historique des observations est disponible concernant la séparation des déchets à la source.,neutre,gestion_dechets,neutre_15,gestion_dechets_13,train,synthetique,14
+nlp_0450,La situation concernant la surveillance de l'air autour des écoles évolue dans le bon sens.,positif,qualite_air,positif_17,qualite_air_08,train,synthetique,15
+nlp_0627,Je suis satisfait de la progression observée concernant le suivi des particules fines.,positif,prevision_pm25,positif_18,prevision_pm25_01,train,synthetique,13
+nlp_0584,"Il reste du travail concernant le graphique des concentrations prévues, mais les avancées sont appréciables.",positif,prevision_pm25,positif_08,prevision_pm25_02,train,synthetique,15
+nlp_0827,Le compte rendu comporte une section concernant la collecte des cartons.,neutre,gestion_dechets,neutre_03,gestion_dechets_01,test,synthetique,11
+nlp_0315,Le suivi concernant le suivi des objets mal triés est effectué à intervalles réguliers.,neutre,gestion_dechets,neutre_06,gestion_dechets_09,train,synthetique,14
+nlp_0137,La situation concernant la gestion des emballages en plastique me paraît loin d'être acceptable.,negatif,gestion_dechets,negatif_18,gestion_dechets_02,train,synthetique,14
+nlp_0844,Le compte rendu comporte une section concernant la série temporelle de particules fines.,neutre,prevision_pm25,neutre_03,prevision_pm25_07,test,synthetique,13
+nlp_0362,La prochaine étape consiste à examiner les données concernant le suivi des particules fines.,neutre,prevision_pm25,neutre_09,prevision_pm25_01,train,synthetique,14
+nlp_0494,Je trouve les initiatives concernant la séparation des déchets à la source rassurantes.,positif,gestion_dechets,positif_12,gestion_dechets_13,train,synthetique,13
+nlp_0061,"On pourrait espérer mieux pour la comparaison des stations de mesure, la situation me déçoit.",negatif,qualite_air,negatif_11,qualite_air_14,train,synthetique,15
+nlp_0665,Ce que je constate concernant la comparaison des prévisions avec les mesures ne me rassure pas.,negatif,prevision_pm25,negatif_02,prevision_pm25_04,val,synthetique,16
+nlp_0526,Les résultats concernant la collecte du verre dans les commerces sont vraiment encourageants.,positif,gestion_dechets,positif_01,gestion_dechets_12,train,synthetique,13
+nlp_0175,"À mon avis, les difficultés concernant la surveillance des épisodes de particules deviennent inquiétantes.",negatif,prevision_pm25,negatif_06,prevision_pm25_03,train,synthetique,14
+nlp_0537,Le changement observé concernant la gestion des emballages en plastique me paraît utile et positif.,positif,gestion_dechets,positif_09,gestion_dechets_02,train,synthetique,15
+nlp_0067,La situation concernant la ventilation des espaces de travail me paraît loin d'être acceptable.,negatif,qualite_air,negatif_18,qualite_air_03,train,synthetique,14
+nlp_0821,On a recensé les éléments disponibles concernant la qualité de l'air dans le quartier.,neutre,qualite_air,neutre_17,qualite_air_01,test,synthetique,14
+nlp_0778,"Malgré les efforts annoncés pour les contrôles des capteurs de CO, je ne vois pas d'amélioration.",negatif,qualite_air,negatif_08,qualite_air_09,test,synthetique,16
+nlp_0382,Le suivi concernant le suivi des particules fines est effectué à intervalles réguliers.,neutre,prevision_pm25,neutre_06,prevision_pm25_01,train,synthetique,13
+nlp_0486,Je suis satisfait de la progression observée concernant la comparaison des stations de mesure.,positif,qualite_air,positif_18,qualite_air_14,train,synthetique,14
+nlp_0219,Un nouveau relevé concernant le suivi des capteurs urbains a été enregistré aujourd'hui.,neutre,qualite_air,neutre_08,qualite_air_02,train,synthetique,13
+nlp_0576,Les résultats concernant la prévision horaire du PM2.5 sont meilleurs que je ne l'espérais.,positif,prevision_pm25,positif_13,prevision_pm25_00,train,synthetique,14
+nlp_0347,Une réunion est prévue pour discuter des informations concernant la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_02,gestion_dechets_02,train,synthetique,15
+nlp_0546,Enfin des avancées concrètes concernant la collecte du verre dans les commerces.,positif,gestion_dechets,positif_14,gestion_dechets_12,train,synthetique,12
+nlp_0801,Je ne trouve pas que les résultats concernant le bulletin de prévision des particules soient convaincants.,negatif,prevision_pm25,negatif_13,prevision_pm25_09,test,synthetique,16
+nlp_0810,"Malgré les efforts annoncés pour le modèle de prévision des particules, je ne vois pas d'amélioration.",negatif,prevision_pm25,negatif_08,prevision_pm25_13,test,synthetique,16
+nlp_0779,"Malgré les efforts annoncés pour le bulletin local sur l'air, je ne vois pas d'amélioration.",negatif,qualite_air,negatif_08,qualite_air_05,test,synthetique,15
+nlp_0399,Un historique des observations est disponible concernant le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_15,prevision_pm25_02,train,synthetique,12
+nlp_0077,Je trouve les derniers résultats concernant la gestion des emballages en plastique assez mauvais.,negatif,gestion_dechets,negatif_09,gestion_dechets_02,train,synthetique,14
+nlp_0197,Je ne suis pas satisfait de la situation concernant le suivi des particules fines.,negatif,prevision_pm25,negatif_05,prevision_pm25_01,train,synthetique,14
+nlp_0632,Ce que je constate concernant les relevés à proximité du trafic ne me rassure pas.,negatif,qualite_air,negatif_02,qualite_air_13,val,synthetique,15
+nlp_0752,C'est une bonne nouvelle de constater ces progrès concernant le suivi des variations horaires de PM2.5.,positif,prevision_pm25,positif_03,prevision_pm25_12,val,synthetique,16
+nlp_0571,Le dernier bilan concernant la prévision horaire du PM2.5 me donne de l'espoir.,positif,prevision_pm25,positif_06,prevision_pm25_00,train,synthetique,13
+nlp_0406,Le tableau contient plusieurs observations concernant la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_12,prevision_pm25_00,train,synthetique,11
+nlp_0513,"Il reste du travail concernant le traitement des déchets ménagers, mais les avancées sont appréciables.",positif,gestion_dechets,positif_08,gestion_dechets_04,train,synthetique,15
+nlp_0339,Le tableau contient plusieurs observations concernant la séparation des déchets à la source.,neutre,gestion_dechets,neutre_12,gestion_dechets_13,train,synthetique,13
+nlp_0896,Les efforts engagés pour le bulletin de prévision des particules me semblent fructueux.,positif,prevision_pm25,positif_16,prevision_pm25_09,test,synthetique,13
+nlp_0228,Le graphique présente les informations disponibles concernant les relevés de CO près du boulevard.,neutre,qualite_air,neutre_07,qualite_air_00,train,synthetique,14
+nlp_0670,Les résultats concernant la comparaison des prévisions avec les mesures sont loin de ce que j'espérais.,negatif,prevision_pm25,negatif_04,prevision_pm25_04,val,synthetique,16
+nlp_0205,"On pourrait espérer mieux pour la surveillance des épisodes de particules, la situation me déçoit.",negatif,prevision_pm25,negatif_11,prevision_pm25_03,train,synthetique,15
+nlp_0746,Je trouve que la situation concernant la sensibilisation au tri des déchets s'améliore nettement.,positif,gestion_dechets,positif_02,gestion_dechets_10,val,synthetique,14
+nlp_0193,Je regrette le manque de progrès concernant le contrôle des prévisions à Gucheng.,negatif,prevision_pm25,negatif_16,prevision_pm25_11,train,synthetique,13
+nlp_0875,Je suis content des progrès réalisés concernant la collecte des canettes en métal.,positif,gestion_dechets,positif_00,gestion_dechets_05,test,synthetique,13
+nlp_0795,"Malgré les efforts annoncés pour la collecte des canettes en métal, je ne vois pas d'amélioration.",negatif,gestion_dechets,negatif_08,gestion_dechets_05,test,synthetique,16
+nlp_0775,Je ne trouve pas que les résultats concernant le suivi des variations de CO soient convaincants.,negatif,qualite_air,negatif_13,qualite_air_12,test,synthetique,16
+nlp_0482,Je suis plutôt optimiste après ce bilan concernant la ventilation des espaces de travail.,positif,qualite_air,positif_15,qualite_air_03,train,synthetique,14
+nlp_0835,Je note les informations disponibles concernant la collecte des canettes en métal.,neutre,gestion_dechets,neutre_13,gestion_dechets_05,test,synthetique,12
+nlp_0466,Le changement observé concernant la comparaison des stations de mesure me paraît utile et positif.,positif,qualite_air,positif_09,qualite_air_14,train,synthetique,15
+nlp_0808,"Malgré les efforts annoncés pour le suivi des erreurs de prévision, je ne vois pas d'amélioration.",negatif,prevision_pm25,negatif_08,prevision_pm25_05,test,synthetique,16
+nlp_0886,Je suis content des progrès réalisés concernant le bulletin de prévision des particules.,positif,prevision_pm25,positif_00,prevision_pm25_09,test,synthetique,13
+nlp_0097,C'est dommage que les progrès concernant la gestion des emballages en plastique soient aussi limités.,negatif,gestion_dechets,negatif_10,gestion_dechets_02,train,synthetique,15
+nlp_0892,Les efforts concernant la comparaison du modèle avec la dernière mesure semblent enfin porter leurs fruits.,positif,prevision_pm25,positif_04,prevision_pm25_14,test,synthetique,16
+nlp_0327,Un historique des observations est disponible concernant la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_15,gestion_dechets_02,train,synthetique,13
+nlp_0295,La prochaine étape consiste à examiner les données concernant le suivi des objets mal triés.,neutre,gestion_dechets,neutre_09,gestion_dechets_09,train,synthetique,15
+nlp_0211,Les données concernant la comparaison des stations de mesure seront examinées lors de la prochaine séance.,neutre,qualite_air,neutre_18,qualite_air_14,train,synthetique,16
+nlp_0441,"Il reste du travail concernant la comparaison des stations de mesure, mais les avancées sont appréciables.",positif,qualite_air,positif_08,qualite_air_14,train,synthetique,16
+nlp_0784,La situation reste préoccupante quand on aborde le tri du papier dans les bureaux.,negatif,gestion_dechets,negatif_01,gestion_dechets_06,test,synthetique,14
+nlp_0079,Je trouve les derniers résultats concernant la séparation des déchets à la source assez mauvais.,negatif,gestion_dechets,negatif_09,gestion_dechets_13,train,synthetique,15
+nlp_0266,Le tableau contient plusieurs observations concernant la comparaison des stations de mesure.,neutre,qualite_air,neutre_12,qualite_air_14,train,synthetique,12
+nlp_0830,Le compte rendu comporte une section concernant la collecte des canettes en métal.,neutre,gestion_dechets,neutre_03,gestion_dechets_05,test,synthetique,13
+nlp_0429,Je trouve plutôt satisfaisante l'évolution concernant le suivi des capteurs urbains.,positif,qualite_air,positif_07,qualite_air_02,train,synthetique,11
+nlp_0142,Le dernier bilan concernant le suivi des particules fines est plutôt alarmant.,negatif,prevision_pm25,negatif_15,prevision_pm25_01,train,synthetique,12
+nlp_0583,"Il reste du travail concernant le contrôle des prévisions à Gucheng, mais les avancées sont appréciables.",positif,prevision_pm25,positif_08,prevision_pm25_11,train,synthetique,16
+nlp_0744,Les progrès constatés concernant la récupération des emballages usagés méritent d'être salués.,positif,gestion_dechets,positif_11,gestion_dechets_07,val,synthetique,12
+nlp_0364,La prochaine étape consiste à examiner les données concernant le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_09,prevision_pm25_02,train,synthetique,14
+nlp_0066,La situation concernant la comparaison des stations de mesure me paraît loin d'être acceptable.,negatif,qualite_air,negatif_18,qualite_air_14,train,synthetique,14
+nlp_0790,Je ne trouve pas que les résultats concernant la collecte des canettes en métal soient convaincants.,negatif,gestion_dechets,negatif_13,gestion_dechets_05,test,synthetique,16
+nlp_0292,La prochaine étape consiste à examiner les données concernant la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_09,gestion_dechets_02,train,synthetique,15
+nlp_0604,On voit une vraie amélioration concernant le graphique des concentrations prévues depuis le début du suivi.,positif,prevision_pm25,positif_10,prevision_pm25_02,train,synthetique,16
+nlp_0858,Je suis content des progrès réalisés concernant les contrôles des capteurs de CO.,positif,qualite_air,positif_00,qualite_air_09,test,synthetique,13
+nlp_0487,Je suis satisfait de la progression observée concernant la ventilation des espaces de travail.,positif,qualite_air,positif_18,qualite_air_03,train,synthetique,14
+nlp_0236,Les observations concernant la comparaison des stations de mesure ont été ajoutées au tableau de suivi.,neutre,qualite_air,neutre_01,qualite_air_14,train,synthetique,16
+nlp_0251,La synthèse hebdomadaire mentionne la comparaison des stations de mesure.,neutre,qualite_air,neutre_05,qualite_air_14,train,synthetique,10
+nlp_0050,Je suis déçu par les résultats concernant la surveillance de l'air autour des écoles.,negatif,qualite_air,negatif_00,qualite_air_08,train,synthetique,14
+nlp_0658,Les résultats obtenus pour le ramassage des déchets dans le quartier suscitent beaucoup d'inquiétude.,negatif,gestion_dechets,negatif_17,gestion_dechets_08,val,synthetique,14
+nlp_0310,Les observations concernant le suivi des objets mal triés ont été ajoutées au tableau de suivi.,neutre,gestion_dechets,neutre_01,gestion_dechets_09,train,synthetique,16
+nlp_0710,La comparaison concernant la comparaison des prévisions avec les mesures porte sur deux périodes.,neutre,prevision_pm25,neutre_14,prevision_pm25_04,val,synthetique,14
+nlp_0276,Une réunion est prévue pour discuter des informations concernant la comparaison des stations de mesure.,neutre,qualite_air,neutre_02,qualite_air_14,train,synthetique,15
+nlp_0895,Les efforts concernant le modèle de prévision des particules semblent enfin porter leurs fruits.,positif,prevision_pm25,positif_04,prevision_pm25_13,test,synthetique,14
+nlp_0166,C'est dommage que les progrès concernant la prévision horaire du PM2.5 soient aussi limités.,negatif,prevision_pm25,negatif_10,prevision_pm25_00,train,synthetique,14
+nlp_0514,"Il reste du travail concernant la séparation des déchets à la source, mais les avancées sont appréciables.",positif,gestion_dechets,positif_08,gestion_dechets_13,train,synthetique,17
+nlp_0034,"À mon avis, les difficultés concernant le suivi des capteurs urbains deviennent inquiétantes.",negatif,qualite_air,negatif_06,qualite_air_02,train,synthetique,13
+nlp_0032,"À mon avis, les difficultés concernant la ventilation des espaces de travail deviennent inquiétantes.",negatif,qualite_air,negatif_06,qualite_air_03,train,synthetique,14
+nlp_0674,Les résultats obtenus pour le suivi des pics de concentration suscitent beaucoup d'inquiétude.,negatif,prevision_pm25,negatif_17,prevision_pm25_08,val,synthetique,13
+nlp_0405,Le document du jour présente des informations concernant la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_00,prevision_pm25_03,train,synthetique,14
+nlp_0519,La situation concernant la séparation des déchets à la source évolue dans le bon sens.,positif,gestion_dechets,positif_17,gestion_dechets_13,train,synthetique,15
+nlp_0431,Le dernier bilan concernant la comparaison des stations de mesure me donne de l'espoir.,positif,qualite_air,positif_06,qualite_air_14,train,synthetique,14
+nlp_0110,"J'espérais une amélioration de la situation pour le suivi des objets mal triés, mais ce n'est pas le cas.",negatif,gestion_dechets,negatif_19,gestion_dechets_09,train,synthetique,19
+nlp_0078,Je trouve les derniers résultats concernant le traitement des déchets ménagers assez mauvais.,negatif,gestion_dechets,negatif_09,gestion_dechets_04,train,synthetique,13
+nlp_0413,L'analyse concernant le contrôle des prévisions à Gucheng est présentée sans conclusion dans ce document.,neutre,prevision_pm25,neutre_19,prevision_pm25_11,train,synthetique,15
+nlp_0313,Le suivi concernant le traitement des déchets ménagers est effectué à intervalles réguliers.,neutre,gestion_dechets,neutre_06,gestion_dechets_04,train,synthetique,13
+nlp_0083,"Franchement, les difficultés concernant le traitement des déchets ménagers me découragent.",negatif,gestion_dechets,negatif_14,gestion_dechets_04,train,synthetique,11
+nlp_0322,La synthèse hebdomadaire mentionne la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_05,gestion_dechets_02,train,synthetique,10
+nlp_0650,Ce que je constate concernant le fonctionnement des points de collecte ne me rassure pas.,negatif,gestion_dechets,negatif_02,gestion_dechets_14,val,synthetique,15
+nlp_0694,La comparaison concernant la récupération des emballages usagés porte sur deux périodes.,neutre,gestion_dechets,neutre_14,gestion_dechets_07,val,synthetique,12
+nlp_0361,La prochaine étape consiste à examiner les données concernant la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_09,prevision_pm25_00,train,synthetique,14
+nlp_0488,Je suis satisfait de la progression observée concernant les relevés de CO près du boulevard.,positif,qualite_air,positif_18,qualite_air_00,train,synthetique,15
+nlp_0465,On voit une vraie amélioration concernant la surveillance de l'air autour des écoles depuis le début du suivi.,positif,qualite_air,positif_10,qualite_air_08,train,synthetique,18
+nlp_0006,Je trouve les derniers résultats concernant la comparaison des stations de mesure assez mauvais.,negatif,qualite_air,negatif_09,qualite_air_14,train,synthetique,14
+nlp_0055,Je regrette le manque de progrès concernant la surveillance de l'air autour des écoles.,negatif,qualite_air,negatif_16,qualite_air_08,train,synthetique,14
+nlp_0735,Je trouve que la situation concernant le relevé de température et d'humidité s'améliore nettement.,positif,qualite_air,positif_02,qualite_air_10,val,synthetique,14
+nlp_0463,On voit une vraie amélioration concernant les relevés de CO près du boulevard depuis le début du suivi.,positif,qualite_air,positif_10,qualite_air_00,train,synthetique,18
+nlp_0324,La synthèse hebdomadaire mentionne la séparation des déchets à la source.,neutre,gestion_dechets,neutre_05,gestion_dechets_13,train,synthetique,11
+nlp_0368,Le graphique présente les informations disponibles concernant le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_07,prevision_pm25_11,train,synthetique,13
+nlp_0098,C'est dommage que les progrès concernant le traitement des déchets ménagers soient aussi limités.,negatif,gestion_dechets,negatif_10,gestion_dechets_04,train,synthetique,14
+nlp_0445,"Il reste du travail concernant la surveillance de l'air autour des écoles, mais les avancées sont appréciables.",positif,qualite_air,positif_08,qualite_air_08,train,synthetique,17
+nlp_0577,Les résultats concernant le suivi des particules fines sont meilleurs que je ne l'espérais.,positif,prevision_pm25,positif_13,prevision_pm25_01,train,synthetique,14
+nlp_0898,Les efforts engagés pour le suivi des erreurs de prévision me semblent fructueux.,positif,prevision_pm25,positif_16,prevision_pm25_05,test,synthetique,13
+nlp_0579,Les résultats concernant le graphique des concentrations prévues sont meilleurs que je ne l'espérais.,positif,prevision_pm25,positif_13,prevision_pm25_02,train,synthetique,14
+nlp_0780,"Malgré les efforts annoncés pour le suivi des variations de CO, je ne vois pas d'amélioration.",negatif,qualite_air,negatif_08,qualite_air_12,test,synthetique,16
+nlp_0026,C'est dommage que les progrès concernant la comparaison des stations de mesure soient aussi limités.,negatif,qualite_air,negatif_10,qualite_air_14,train,synthetique,15
+nlp_0085,"Franchement, les difficultés concernant le suivi des objets mal triés me découragent.",negatif,gestion_dechets,negatif_14,gestion_dechets_09,train,synthetique,12
+nlp_0011,"Franchement, les difficultés concernant la comparaison des stations de mesure me découragent.",negatif,qualite_air,negatif_14,qualite_air_14,train,synthetique,12
+nlp_0335,Le document du jour présente des informations concernant le suivi des objets mal triés.,neutre,gestion_dechets,neutre_00,gestion_dechets_09,train,synthetique,14
+nlp_0245,Le suivi concernant la surveillance de l'air autour des écoles est effectué à intervalles réguliers.,neutre,qualite_air,neutre_06,qualite_air_08,train,synthetique,15
+nlp_0679,La comparaison concernant les mesures atmosphériques près de la route porte sur deux périodes.,neutre,qualite_air,neutre_14,qualite_air_04,val,synthetique,14
+nlp_0307,Les observations concernant la gestion des emballages en plastique ont été ajoutées au tableau de suivi.,neutre,gestion_dechets,neutre_01,gestion_dechets_02,train,synthetique,16
+nlp_0592,Je suis agréablement surpris par les résultats concernant le suivi des particules fines.,positif,prevision_pm25,positif_05,prevision_pm25_01,train,synthetique,13
+nlp_0119,Je suis déçu par les résultats concernant la séparation des déchets à la source.,negatif,gestion_dechets,negatif_00,gestion_dechets_13,train,synthetique,14
+nlp_0291,La prochaine étape consiste à examiner les données concernant la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_09,gestion_dechets_12,train,synthetique,16
+nlp_0317,Les informations concernant la gestion des emballages en plastique sont regroupées dans un fichier.,neutre,gestion_dechets,neutre_11,gestion_dechets_02,train,synthetique,14
+nlp_0030,C'est dommage que les progrès concernant la surveillance de l'air autour des écoles soient aussi limités.,negatif,qualite_air,negatif_10,qualite_air_08,train,synthetique,16
+nlp_0056,Je ne suis pas satisfait de la situation concernant la comparaison des stations de mesure.,negatif,qualite_air,negatif_05,qualite_air_14,train,synthetique,15
+nlp_0418,Une réunion est prévue pour discuter des informations concernant le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_02,prevision_pm25_11,train,synthetique,15
+nlp_0600,Les résultats concernant la surveillance des épisodes de particules sont vraiment encourageants.,positif,prevision_pm25,positif_01,prevision_pm25_03,train,synthetique,12
+nlp_0851,On a recensé les éléments disponibles concernant le bulletin de prévision des particules.,neutre,prevision_pm25,neutre_17,prevision_pm25_09,test,synthetique,13
+nlp_0369,Le graphique présente les informations disponibles concernant le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_07,prevision_pm25_02,train,synthetique,12
+nlp_0082,"Franchement, les difficultés concernant la gestion des emballages en plastique me découragent.",negatif,gestion_dechets,negatif_14,gestion_dechets_02,train,synthetique,12
+nlp_0630,Je suis satisfait de la progression observée concernant la surveillance des épisodes de particules.,positif,prevision_pm25,positif_18,prevision_pm25_03,train,synthetique,14
+nlp_0376,Les observations concernant la prévision horaire du PM2.5 ont été ajoutées au tableau de suivi.,neutre,prevision_pm25,neutre_01,prevision_pm25_00,train,synthetique,15
+nlp_0863,Les efforts concernant les contrôles des capteurs de CO semblent enfin porter leurs fruits.,positif,qualite_air,positif_04,qualite_air_09,test,synthetique,14
+nlp_0427,Je trouve plutôt satisfaisante l'évolution concernant la ventilation des espaces de travail.,positif,qualite_air,positif_07,qualite_air_03,train,synthetique,12
+nlp_0788,Je ne trouve pas que les résultats concernant le tri des bouteilles en verre soient convaincants.,negatif,gestion_dechets,negatif_13,gestion_dechets_00,test,synthetique,16
+nlp_0570,Je trouve plutôt satisfaisante l'évolution concernant la surveillance des épisodes de particules.,positif,prevision_pm25,positif_07,prevision_pm25_03,train,synthetique,12
+nlp_0698,La présentation comprend un point concernant le ramassage des déchets dans le quartier.,neutre,gestion_dechets,neutre_16,gestion_dechets_08,val,synthetique,13
+nlp_0287,Un nouveau relevé concernant la gestion des emballages en plastique a été enregistré aujourd'hui.,neutre,gestion_dechets,neutre_08,gestion_dechets_02,train,synthetique,14
+nlp_0715,La présentation comprend un point concernant la comparaison des prévisions avec les mesures.,neutre,prevision_pm25,neutre_16,prevision_pm25_04,val,synthetique,13
+nlp_0540,Le changement observé concernant le suivi des objets mal triés me paraît utile et positif.,positif,gestion_dechets,positif_09,gestion_dechets_09,train,synthetique,15
+nlp_0358,Un nouveau relevé concernant le contrôle des prévisions à Gucheng a été enregistré aujourd'hui.,neutre,prevision_pm25,neutre_08,prevision_pm25_11,train,synthetique,14
+nlp_0769,La situation reste préoccupante quand on aborde le bulletin local sur l'air.,negatif,qualite_air,negatif_01,qualite_air_05,test,synthetique,12
+nlp_0846,Je note les informations disponibles concernant le bulletin de prévision des particules.,neutre,prevision_pm25,neutre_13,prevision_pm25_09,test,synthetique,12
+nlp_0719,Le rapport indique la période étudiée concernant le suivi des pics de concentration.,neutre,prevision_pm25,neutre_10,prevision_pm25_08,val,synthetique,13
+nlp_0395,La synthèse hebdomadaire mentionne la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_05,prevision_pm25_03,train,synthetique,10
+nlp_0501,Le dernier bilan concernant la collecte du verre dans les commerces me donne de l'espoir.,positif,gestion_dechets,positif_06,gestion_dechets_12,train,synthetique,15
+nlp_0366,Le graphique présente les informations disponibles concernant la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_07,prevision_pm25_00,train,synthetique,12
+nlp_0731,Je trouve que la situation concernant les mesures de gaz dans le centre-ville s'améliore nettement.,positif,qualite_air,positif_02,qualite_air_06,val,synthetique,15
+nlp_0483,Je suis plutôt optimiste après ce bilan concernant les relevés de CO près du boulevard.,positif,qualite_air,positif_15,qualite_air_00,train,synthetique,15
+nlp_0410,Le tableau contient plusieurs observations concernant la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_12,prevision_pm25_03,train,synthetique,12
+nlp_0474,Le bilan concernant le suivi des capteurs urbains est prometteur malgré les difficultés restantes.,positif,qualite_air,positif_19,qualite_air_02,train,synthetique,14
+nlp_0293,La prochaine étape consiste à examiner les données concernant le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_09,gestion_dechets_04,train,synthetique,14
+nlp_0008,Je trouve les derniers résultats concernant les relevés de CO près du boulevard assez mauvais.,negatif,qualite_air,negatif_09,qualite_air_00,train,synthetique,15
+nlp_0452,Je suis agréablement surpris par les résultats concernant la ventilation des espaces de travail.,positif,qualite_air,positif_05,qualite_air_03,train,synthetique,14
+nlp_0156,Le bilan concernant la prévision horaire du PM2.5 me laisse une impression négative.,negatif,prevision_pm25,negatif_07,prevision_pm25_00,train,synthetique,13
+nlp_0352,Les données concernant le suivi des particules fines seront examinées lors de la prochaine séance.,neutre,prevision_pm25,neutre_18,prevision_pm25_01,train,synthetique,15
+nlp_0430,Je trouve plutôt satisfaisante l'évolution concernant la surveillance de l'air autour des écoles.,positif,qualite_air,positif_07,qualite_air_08,train,synthetique,13
+nlp_0102,"À mon avis, les difficultés concernant la gestion des emballages en plastique deviennent inquiétantes.",negatif,gestion_dechets,negatif_06,gestion_dechets_02,train,synthetique,14
+nlp_0200,Je ne suis pas satisfait de la situation concernant la surveillance des épisodes de particules.,negatif,prevision_pm25,negatif_05,prevision_pm25_03,train,synthetique,15
+nlp_0614,Le bilan concernant le graphique des concentrations prévues est prometteur malgré les difficultés restantes.,positif,prevision_pm25,positif_19,prevision_pm25_02,train,synthetique,14
+nlp_0529,Les résultats concernant la séparation des déchets à la source sont vraiment encourageants.,positif,gestion_dechets,positif_01,gestion_dechets_13,train,synthetique,13
+nlp_0816,Je note les informations disponibles concernant la qualité de l'air dans le quartier.,neutre,qualite_air,neutre_13,qualite_air_01,test,synthetique,13
+nlp_0381,Le suivi concernant la prévision horaire du PM2.5 est effectué à intervalles réguliers.,neutre,prevision_pm25,neutre_06,prevision_pm25_00,train,synthetique,13
+nlp_0301,Ces données sont utilisées pour documenter la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_04,gestion_dechets_12,train,synthetique,13
+nlp_0417,Une réunion est prévue pour discuter des informations concernant le suivi des particules fines.,neutre,prevision_pm25,neutre_02,prevision_pm25_01,train,synthetique,14
+nlp_0879,Les efforts concernant le tri du papier dans les bureaux semblent enfin porter leurs fruits.,positif,gestion_dechets,positif_04,gestion_dechets_06,test,synthetique,15
+nlp_0320,Les informations concernant le suivi des objets mal triés sont regroupées dans un fichier.,neutre,gestion_dechets,neutre_11,gestion_dechets_09,train,synthetique,14
+nlp_0003,Le dernier bilan concernant les relevés de CO près du boulevard est plutôt alarmant.,negatif,qualite_air,negatif_15,qualite_air_00,train,synthetique,14
+nlp_0255,La synthèse hebdomadaire mentionne la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_05,qualite_air_08,train,synthetique,11
+nlp_0508,Les résultats concernant le traitement des déchets ménagers sont meilleurs que je ne l'espérais.,positif,gestion_dechets,positif_13,gestion_dechets_04,train,synthetique,14
+nlp_0500,Je trouve plutôt satisfaisante l'évolution concernant le suivi des objets mal triés.,positif,gestion_dechets,positif_07,gestion_dechets_09,train,synthetique,12
+nlp_0267,Le tableau contient plusieurs observations concernant la ventilation des espaces de travail.,neutre,qualite_air,neutre_12,qualite_air_03,train,synthetique,12
+nlp_0159,Le bilan concernant le graphique des concentrations prévues me laisse une impression négative.,negatif,prevision_pm25,negatif_07,prevision_pm25_02,train,synthetique,13
+nlp_0522,Je suis agréablement surpris par les résultats concernant la gestion des emballages en plastique.,positif,gestion_dechets,positif_05,gestion_dechets_02,train,synthetique,14
+nlp_0837,On a recensé les éléments disponibles concernant la collecte des cartons.,neutre,gestion_dechets,neutre_17,gestion_dechets_01,test,synthetique,11
+nlp_0568,Je trouve plutôt satisfaisante l'évolution concernant le contrôle des prévisions à Gucheng.,positif,prevision_pm25,positif_07,prevision_pm25_11,train,synthetique,12
+nlp_0333,Le document du jour présente des informations concernant le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_00,gestion_dechets_04,train,synthetique,13
+nlp_0433,Le dernier bilan concernant les relevés de CO près du boulevard me donne de l'espoir.,positif,qualite_air,positif_06,qualite_air_00,train,synthetique,15
+nlp_0306,Les observations concernant la collecte du verre dans les commerces ont été ajoutées au tableau de suivi.,neutre,gestion_dechets,neutre_01,gestion_dechets_12,train,synthetique,17
+nlp_0437,Les résultats concernant la ventilation des espaces de travail sont meilleurs que je ne l'espérais.,positif,qualite_air,positif_13,qualite_air_03,train,synthetique,15
+nlp_0527,Les résultats concernant la gestion des emballages en plastique sont vraiment encourageants.,positif,gestion_dechets,positif_01,gestion_dechets_02,train,synthetique,12
+nlp_0409,Le tableau contient plusieurs observations concernant le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_12,prevision_pm25_02,train,synthetique,11
+nlp_0894,Les efforts concernant la série temporelle de particules fines semblent enfin porter leurs fruits.,positif,prevision_pm25,positif_04,prevision_pm25_07,test,synthetique,14
+nlp_0360,Un nouveau relevé concernant la surveillance des épisodes de particules a été enregistré aujourd'hui.,neutre,prevision_pm25,neutre_08,prevision_pm25_03,train,synthetique,14
+nlp_0586,La situation concernant la prévision horaire du PM2.5 évolue dans le bon sens.,positif,prevision_pm25,positif_17,prevision_pm25_00,train,synthetique,13
+nlp_0656,Les résultats obtenus pour la sensibilisation au tri des déchets suscitent beaucoup d'inquiétude.,negatif,gestion_dechets,negatif_17,gestion_dechets_10,val,synthetique,13
+nlp_0660,Les résultats obtenus pour le fonctionnement des points de collecte suscitent beaucoup d'inquiétude.,negatif,gestion_dechets,negatif_17,gestion_dechets_14,val,synthetique,13
+nlp_0213,Les données concernant les relevés de CO près du boulevard seront examinées lors de la prochaine séance.,neutre,qualite_air,neutre_18,qualite_air_00,train,synthetique,17
+nlp_0829,Le compte rendu comporte une section concernant le tri du papier dans les bureaux.,neutre,gestion_dechets,neutre_03,gestion_dechets_06,test,synthetique,14
+nlp_0080,Je trouve les derniers résultats concernant le suivi des objets mal triés assez mauvais.,negatif,gestion_dechets,negatif_09,gestion_dechets_09,train,synthetique,14
+nlp_0149,Je trouve les derniers résultats concernant le graphique des concentrations prévues assez mauvais.,negatif,prevision_pm25,negatif_09,prevision_pm25_02,train,synthetique,13
+nlp_0260,Un historique des observations est disponible concernant la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_15,qualite_air_08,train,synthetique,14
+nlp_0595,Je suis agréablement surpris par les résultats concernant la surveillance des épisodes de particules.,positif,prevision_pm25,positif_05,prevision_pm25_03,train,synthetique,14
+nlp_0843,Le compte rendu comporte une section concernant le suivi des erreurs de prévision.,neutre,prevision_pm25,neutre_03,prevision_pm25_05,test,synthetique,13
+nlp_0383,Le suivi concernant le contrôle des prévisions à Gucheng est effectué à intervalles réguliers.,neutre,prevision_pm25,neutre_06,prevision_pm25_11,train,synthetique,14
+nlp_0484,Je suis plutôt optimiste après ce bilan concernant le suivi des capteurs urbains.,positif,qualite_air,positif_15,qualite_air_02,train,synthetique,13
+nlp_0134,"On pourrait espérer mieux pour la séparation des déchets à la source, la situation me déçoit.",negatif,gestion_dechets,negatif_11,gestion_dechets_13,train,synthetique,16
+nlp_0469,Le changement observé concernant le suivi des capteurs urbains me paraît utile et positif.,positif,qualite_air,positif_09,qualite_air_02,train,synthetique,14
+nlp_0549,Enfin des avancées concrètes concernant la séparation des déchets à la source.,positif,gestion_dechets,positif_14,gestion_dechets_13,train,synthetique,12
+nlp_0507,Les résultats concernant la gestion des emballages en plastique sont meilleurs que je ne l'espérais.,positif,gestion_dechets,positif_13,gestion_dechets_02,train,synthetique,15
+nlp_0654,Les résultats concernant la récupération des emballages usagés sont loin de ce que j'espérais.,negatif,gestion_dechets,negatif_04,gestion_dechets_07,val,synthetique,14
+nlp_0639,Les résultats concernant les mesures atmosphériques près de la route sont loin de ce que j'espérais.,negatif,qualite_air,negatif_04,qualite_air_04,val,synthetique,16
+nlp_0753,C'est une bonne nouvelle de constater ces progrès concernant l'estimation du PM2.5 à l'heure suivante.,positif,prevision_pm25,positif_03,prevision_pm25_06,val,synthetique,15
+nlp_0282,Les données concernant la gestion des emballages en plastique seront examinées lors de la prochaine séance.,neutre,gestion_dechets,neutre_18,gestion_dechets_02,train,synthetique,16
+nlp_0688,Le rapport indique la période étudiée concernant les mesures de pollution en zone résidentielle.,neutre,qualite_air,neutre_10,qualite_air_11,val,synthetique,14
+nlp_0706,La comparaison concernant la surveillance des concentrations nocturnes porte sur deux périodes.,neutre,prevision_pm25,neutre_14,prevision_pm25_10,val,synthetique,12
+nlp_0297,Le graphique présente les informations disponibles concernant la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_07,gestion_dechets_02,train,synthetique,13
+nlp_0173,"À mon avis, les difficultés concernant le contrôle des prévisions à Gucheng deviennent inquiétantes.",negatif,prevision_pm25,negatif_06,prevision_pm25_11,train,synthetique,14
+nlp_0864,Les efforts concernant le bulletin local sur l'air semblent enfin porter leurs fruits.,positif,qualite_air,positif_04,qualite_air_05,test,synthetique,13
+nlp_0468,Le changement observé concernant les relevés de CO près du boulevard me paraît utile et positif.,positif,qualite_air,positif_09,qualite_air_00,train,synthetique,16
+nlp_0813,Le compte rendu comporte une section concernant les contrôles des capteurs de CO.,neutre,qualite_air,neutre_03,qualite_air_09,test,synthetique,13
+nlp_0809,"Malgré les efforts annoncés pour la série temporelle de particules fines, je ne vois pas d'amélioration.",negatif,prevision_pm25,negatif_08,prevision_pm25_07,test,synthetique,16
+nlp_0091,Les problèmes observés concernant la collecte du verre dans les commerces ne semblent pas se résoudre.,negatif,gestion_dechets,negatif_12,gestion_dechets_12,train,synthetique,16
+nlp_0842,Le compte rendu comporte une section concernant la comparaison du modèle avec la dernière mesure.,neutre,prevision_pm25,neutre_03,prevision_pm25_14,test,synthetique,15
+nlp_0182,Il y a encore trop de problèmes liés à le suivi des particules fines.,negatif,prevision_pm25,negatif_03,prevision_pm25_01,train,synthetique,14
+nlp_0862,Les efforts concernant le suivi de la pollution aux heures de pointe semblent enfin porter leurs fruits.,positif,qualite_air,positif_04,qualite_air_07,test,synthetique,17
+nlp_0803,Je ne trouve pas que les résultats concernant le suivi des erreurs de prévision soient convaincants.,negatif,prevision_pm25,negatif_13,prevision_pm25_05,test,synthetique,16
+nlp_0070,La situation concernant la surveillance de l'air autour des écoles me paraît loin d'être acceptable.,negatif,qualite_air,negatif_18,qualite_air_08,train,synthetique,15
+nlp_0132,"On pourrait espérer mieux pour la gestion des emballages en plastique, la situation me déçoit.",negatif,gestion_dechets,negatif_11,gestion_dechets_02,train,synthetique,15
+nlp_0599,Les résultats concernant le graphique des concentrations prévues sont vraiment encourageants.,positif,prevision_pm25,positif_01,prevision_pm25_02,train,synthetique,11
+nlp_0478,Enfin des avancées concrètes concernant les relevés de CO près du boulevard.,positif,qualite_air,positif_14,qualite_air_00,train,synthetique,12
+nlp_0136,La situation concernant la collecte du verre dans les commerces me paraît loin d'être acceptable.,negatif,gestion_dechets,negatif_18,gestion_dechets_12,train,synthetique,15
+nlp_0165,Les problèmes observés concernant la surveillance des épisodes de particules ne semblent pas se résoudre.,negatif,prevision_pm25,negatif_12,prevision_pm25_03,train,synthetique,15
+nlp_0029,C'est dommage que les progrès concernant le suivi des capteurs urbains soient aussi limités.,negatif,qualite_air,negatif_10,qualite_air_02,train,synthetique,14
+nlp_0498,Je trouve plutôt satisfaisante l'évolution concernant le traitement des déchets ménagers.,positif,gestion_dechets,positif_07,gestion_dechets_04,train,synthetique,11
+nlp_0194,Je regrette le manque de progrès concernant le graphique des concentrations prévues.,negatif,prevision_pm25,negatif_16,prevision_pm25_02,train,synthetique,12
+nlp_0312,Le suivi concernant la gestion des emballages en plastique est effectué à intervalles réguliers.,neutre,gestion_dechets,neutre_06,gestion_dechets_02,train,synthetique,14
+nlp_0724,C'est une bonne nouvelle de constater ces progrès concernant les mesures atmosphériques près de la route.,positif,qualite_air,positif_03,qualite_air_04,val,synthetique,16
+nlp_0641,Les résultats obtenus pour les mesures de gaz dans le centre-ville suscitent beaucoup d'inquiétude.,negatif,qualite_air,negatif_17,qualite_air_06,val,synthetique,14
+nlp_0538,Le changement observé concernant le traitement des déchets ménagers me paraît utile et positif.,positif,gestion_dechets,positif_09,gestion_dechets_04,train,synthetique,14
+nlp_0141,Le dernier bilan concernant la prévision horaire du PM2.5 est plutôt alarmant.,negatif,prevision_pm25,negatif_15,prevision_pm25_00,train,synthetique,12
+nlp_0174,"À mon avis, les difficultés concernant le graphique des concentrations prévues deviennent inquiétantes.",negatif,prevision_pm25,negatif_06,prevision_pm25_02,train,synthetique,13
+nlp_0007,Je trouve les derniers résultats concernant la ventilation des espaces de travail assez mauvais.,negatif,qualite_air,negatif_09,qualite_air_03,train,synthetique,14
+nlp_0582,"Il reste du travail concernant le suivi des particules fines, mais les avancées sont appréciables.",positif,prevision_pm25,positif_08,prevision_pm25_01,train,synthetique,15
+nlp_0378,Les observations concernant le contrôle des prévisions à Gucheng ont été ajoutées au tableau de suivi.,neutre,prevision_pm25,neutre_01,prevision_pm25_11,train,synthetique,16
+nlp_0074,Le dernier bilan concernant la séparation des déchets à la source est plutôt alarmant.,negatif,gestion_dechets,negatif_15,gestion_dechets_13,train,synthetique,14
+nlp_0619,Enfin des avancées concrètes concernant le graphique des concentrations prévues.,positif,prevision_pm25,positif_14,prevision_pm25_02,train,synthetique,10
+nlp_0332,Le document du jour présente des informations concernant la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_00,gestion_dechets_02,train,synthetique,14
+nlp_0887,Je suis content des progrès réalisés concernant la comparaison du modèle avec la dernière mesure.,positif,prevision_pm25,positif_00,prevision_pm25_14,test,synthetique,15
+nlp_0146,Je trouve les derniers résultats concernant la prévision horaire du PM2.5 assez mauvais.,negatif,prevision_pm25,negatif_09,prevision_pm25_00,train,synthetique,13
+nlp_0235,Ces données sont utilisées pour documenter la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_04,qualite_air_08,train,synthetique,13
+nlp_0221,La prochaine étape consiste à examiner les données concernant la comparaison des stations de mesure.,neutre,qualite_air,neutre_09,qualite_air_14,train,synthetique,15
+nlp_0585,"Il reste du travail concernant la surveillance des épisodes de particules, mais les avancées sont appréciables.",positif,prevision_pm25,positif_08,prevision_pm25_03,train,synthetique,16
+nlp_0804,Je ne trouve pas que les résultats concernant la série temporelle de particules fines soient convaincants.,negatif,prevision_pm25,negatif_13,prevision_pm25_07,test,synthetique,16
+nlp_0133,"On pourrait espérer mieux pour le traitement des déchets ménagers, la situation me déçoit.",negatif,gestion_dechets,negatif_11,gestion_dechets_04,train,synthetique,14
+nlp_0743,Les progrès constatés concernant le ramassage des déchets dans le quartier méritent d'être salués.,positif,gestion_dechets,positif_11,gestion_dechets_08,val,synthetique,14
+nlp_0328,Un historique des observations est disponible concernant le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_15,gestion_dechets_04,train,synthetique,12
+nlp_0186,Je suis déçu par les résultats concernant la prévision horaire du PM2.5.,negatif,prevision_pm25,negatif_00,prevision_pm25_00,train,synthetique,12
+nlp_0042,Il y a encore trop de problèmes liés à la ventilation des espaces de travail.,negatif,qualite_air,negatif_03,qualite_air_03,train,synthetique,15
+nlp_0552,Je suis plutôt optimiste après ce bilan concernant la gestion des emballages en plastique.,positif,gestion_dechets,positif_15,gestion_dechets_02,train,synthetique,14
+nlp_0109,"J'espérais une amélioration de la situation pour la séparation des déchets à la source, mais ce n'est pas le cas.",negatif,gestion_dechets,negatif_19,gestion_dechets_13,train,synthetique,20
+nlp_0426,Je trouve plutôt satisfaisante l'évolution concernant la comparaison des stations de mesure.,positif,qualite_air,positif_07,qualite_air_14,train,synthetique,12
+nlp_0057,Je ne suis pas satisfait de la situation concernant la ventilation des espaces de travail.,negatif,qualite_air,negatif_05,qualite_air_03,train,synthetique,15
+nlp_0603,On voit une vraie amélioration concernant le contrôle des prévisions à Gucheng depuis le début du suivi.,positif,prevision_pm25,positif_10,prevision_pm25_11,train,synthetique,17
+nlp_0351,Les données concernant la prévision horaire du PM2.5 seront examinées lors de la prochaine séance.,neutre,prevision_pm25,neutre_18,prevision_pm25_00,train,synthetique,15
+nlp_0502,Le dernier bilan concernant la gestion des emballages en plastique me donne de l'espoir.,positif,gestion_dechets,positif_06,gestion_dechets_02,train,synthetique,14
+nlp_0025,Les problèmes observés concernant la surveillance de l'air autour des écoles ne semblent pas se résoudre.,negatif,qualite_air,negatif_12,qualite_air_08,train,synthetique,16
+nlp_0666,Les résultats concernant la surveillance des concentrations nocturnes sont loin de ce que j'espérais.,negatif,prevision_pm25,negatif_04,prevision_pm25_10,val,synthetique,14
+nlp_0434,Le dernier bilan concernant le suivi des capteurs urbains me donne de l'espoir.,positif,qualite_air,positif_06,qualite_air_02,train,synthetique,13
+nlp_0440,Les résultats concernant la surveillance de l'air autour des écoles sont meilleurs que je ne l'espérais.,positif,qualite_air,positif_13,qualite_air_08,train,synthetique,16
+nlp_0052,Je regrette le manque de progrès concernant la ventilation des espaces de travail.,negatif,qualite_air,negatif_16,qualite_air_03,train,synthetique,13
+nlp_0412,L'analyse concernant le suivi des particules fines est présentée sans conclusion dans ce document.,neutre,prevision_pm25,neutre_19,prevision_pm25_01,train,synthetique,14
+nlp_0824,On a recensé les éléments disponibles concernant le bulletin local sur l'air.,neutre,qualite_air,neutre_17,qualite_air_05,test,synthetique,12
+nlp_0721,C'est une bonne nouvelle de constater ces progrès concernant les mesures de gaz dans le centre-ville.,positif,qualite_air,positif_03,qualite_air_06,val,synthetique,16
+nlp_0265,Le document du jour présente des informations concernant la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_00,qualite_air_08,train,synthetique,15
+nlp_0693,La comparaison concernant le ramassage des déchets dans le quartier porte sur deux périodes.,neutre,gestion_dechets,neutre_14,gestion_dechets_08,val,synthetique,14
+nlp_0618,Enfin des avancées concrètes concernant le contrôle des prévisions à Gucheng.,positif,prevision_pm25,positif_14,prevision_pm25_11,train,synthetique,11
+nlp_0704,Le rapport indique la période étudiée concernant la récupération des emballages usagés.,neutre,gestion_dechets,neutre_10,gestion_dechets_07,val,synthetique,12
+nlp_0356,Un nouveau relevé concernant la prévision horaire du PM2.5 a été enregistré aujourd'hui.,neutre,prevision_pm25,neutre_08,prevision_pm25_00,train,synthetique,13
+nlp_0019,Le bilan concernant le suivi des capteurs urbains me laisse une impression négative.,negatif,qualite_air,negatif_07,qualite_air_02,train,synthetique,13
+nlp_0845,Le compte rendu comporte une section concernant le modèle de prévision des particules.,neutre,prevision_pm25,neutre_03,prevision_pm25_13,test,synthetique,13
+nlp_0343,L'analyse concernant le traitement des déchets ménagers est présentée sans conclusion dans ce document.,neutre,gestion_dechets,neutre_19,gestion_dechets_04,train,synthetique,14
+nlp_0084,"Franchement, les difficultés concernant la séparation des déchets à la source me découragent.",negatif,gestion_dechets,negatif_14,gestion_dechets_13,train,synthetique,13
+nlp_0062,"On pourrait espérer mieux pour la ventilation des espaces de travail, la situation me déçoit.",negatif,qualite_air,negatif_11,qualite_air_03,train,synthetique,15
+nlp_0273,L'analyse concernant les relevés de CO près du boulevard est présentée sans conclusion dans ce document.,neutre,qualite_air,neutre_19,qualite_air_00,train,synthetique,16
+nlp_0286,Un nouveau relevé concernant la collecte du verre dans les commerces a été enregistré aujourd'hui.,neutre,gestion_dechets,neutre_08,gestion_dechets_12,train,synthetique,15
+nlp_0363,La prochaine étape consiste à examiner les données concernant le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_09,prevision_pm25_11,train,synthetique,15
+nlp_0890,Je suis content des progrès réalisés concernant le modèle de prévision des particules.,positif,prevision_pm25,positif_00,prevision_pm25_13,test,synthetique,13
+nlp_0013,"Franchement, les difficultés concernant les relevés de CO près du boulevard me découragent.",negatif,qualite_air,negatif_14,qualite_air_00,train,synthetique,13
+nlp_0183,Il y a encore trop de problèmes liés à le contrôle des prévisions à Gucheng.,negatif,prevision_pm25,negatif_03,prevision_pm25_11,train,synthetique,15
+nlp_0389,Les informations concernant le graphique des concentrations prévues sont regroupées dans un fichier.,neutre,prevision_pm25,neutre_11,prevision_pm25_02,train,synthetique,13
+nlp_0722,C'est une bonne nouvelle de constater ces progrès concernant les relevés à proximité du trafic.,positif,qualite_air,positif_03,qualite_air_13,val,synthetique,15
+nlp_0224,La prochaine étape consiste à examiner les données concernant le suivi des capteurs urbains.,neutre,qualite_air,neutre_09,qualite_air_02,train,synthetique,14
+nlp_0559,Je suis satisfait de la progression observée concernant la séparation des déchets à la source.,positif,gestion_dechets,positif_18,gestion_dechets_13,train,synthetique,15
+nlp_0634,Ce que je constate concernant les mesures atmosphériques près de la route ne me rassure pas.,negatif,qualite_air,negatif_02,qualite_air_04,val,synthetique,16
+nlp_0645,Les résultats obtenus pour le relevé de température et d'humidité suscitent beaucoup d'inquiétude.,negatif,qualite_air,negatif_17,qualite_air_10,val,synthetique,13
+nlp_0531,On voit une vraie amélioration concernant la collecte du verre dans les commerces depuis le début du suivi.,positif,gestion_dechets,positif_10,gestion_dechets_12,train,synthetique,18
+nlp_0528,Les résultats concernant le traitement des déchets ménagers sont vraiment encourageants.,positif,gestion_dechets,positif_01,gestion_dechets_04,train,synthetique,11
+nlp_0637,Les résultats concernant les relevés à proximité du trafic sont loin de ce que j'espérais.,negatif,qualite_air,negatif_04,qualite_air_13,val,synthetique,15
+nlp_0177,"J'espérais une amélioration de la situation pour le suivi des particules fines, mais ce n'est pas le cas.",negatif,prevision_pm25,negatif_19,prevision_pm25_01,train,synthetique,18
+nlp_0605,On voit une vraie amélioration concernant la surveillance des épisodes de particules depuis le début du suivi.,positif,prevision_pm25,positif_10,prevision_pm25_03,train,synthetique,17
+nlp_0447,La situation concernant la ventilation des espaces de travail évolue dans le bon sens.,positif,qualite_air,positif_17,qualite_air_03,train,synthetique,14
+nlp_0421,Je trouve les initiatives concernant la comparaison des stations de mesure rassurantes.,positif,qualite_air,positif_12,qualite_air_14,train,synthetique,12
+nlp_0164,Les problèmes observés concernant le graphique des concentrations prévues ne semblent pas se résoudre.,negatif,prevision_pm25,negatif_12,prevision_pm25_02,train,synthetique,14
+nlp_0249,Les informations concernant le suivi des capteurs urbains sont regroupées dans un fichier.,neutre,qualite_air,neutre_11,qualite_air_02,train,synthetique,13
+nlp_0741,Les progrès constatés concernant la sensibilisation au tri des déchets méritent d'être salués.,positif,gestion_dechets,positif_11,gestion_dechets_10,val,synthetique,13
+nlp_0794,"Malgré les efforts annoncés pour le tri du papier dans les bureaux, je ne vois pas d'amélioration.",negatif,gestion_dechets,negatif_08,gestion_dechets_06,test,synthetique,17
+nlp_0075,Le dernier bilan concernant le suivi des objets mal triés est plutôt alarmant.,negatif,gestion_dechets,negatif_15,gestion_dechets_09,train,synthetique,13
+nlp_0114,Il y a encore trop de problèmes liés à la séparation des déchets à la source.,negatif,gestion_dechets,negatif_03,gestion_dechets_13,train,synthetique,16
+nlp_0515,"Il reste du travail concernant le suivi des objets mal triés, mais les avancées sont appréciables.",positif,gestion_dechets,positif_08,gestion_dechets_09,train,synthetique,16
+nlp_0496,Je trouve plutôt satisfaisante l'évolution concernant la collecte du verre dans les commerces.,positif,gestion_dechets,positif_07,gestion_dechets_12,train,synthetique,13
+nlp_0105,"À mon avis, les difficultés concernant le suivi des objets mal triés deviennent inquiétantes.",negatif,gestion_dechets,negatif_06,gestion_dechets_09,train,synthetique,14
+nlp_0115,Il y a encore trop de problèmes liés à le suivi des objets mal triés.,negatif,gestion_dechets,negatif_03,gestion_dechets_09,train,synthetique,15
+nlp_0451,Je suis agréablement surpris par les résultats concernant la comparaison des stations de mesure.,positif,qualite_air,positif_05,qualite_air_14,train,synthetique,14
+nlp_0093,Les problèmes observés concernant le traitement des déchets ménagers ne semblent pas se résoudre.,negatif,gestion_dechets,negatif_12,gestion_dechets_04,train,synthetique,14
+nlp_0798,La situation reste préoccupante quand on aborde le suivi des erreurs de prévision.,negatif,prevision_pm25,negatif_01,prevision_pm25_05,test,synthetique,13
+nlp_0090,Le bilan concernant le suivi des objets mal triés me laisse une impression négative.,negatif,gestion_dechets,negatif_07,gestion_dechets_09,train,synthetique,14
+nlp_0337,Le tableau contient plusieurs observations concernant la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_12,gestion_dechets_02,train,synthetique,12
+nlp_0889,Je suis content des progrès réalisés concernant la série temporelle de particules fines.,positif,prevision_pm25,positif_00,prevision_pm25_07,test,synthetique,13
+nlp_0825,On a recensé les éléments disponibles concernant le suivi des variations de CO.,neutre,qualite_air,neutre_17,qualite_air_12,test,synthetique,13
+nlp_0836,On a recensé les éléments disponibles concernant le classement des matériaux recyclables.,neutre,gestion_dechets,neutre_17,gestion_dechets_11,test,synthetique,12
+nlp_0548,Enfin des avancées concrètes concernant le traitement des déchets ménagers.,positif,gestion_dechets,positif_14,gestion_dechets_04,train,synthetique,10
+nlp_0553,Je suis plutôt optimiste après ce bilan concernant le traitement des déchets ménagers.,positif,gestion_dechets,positif_15,gestion_dechets_04,train,synthetique,13
+nlp_0095,Les problèmes observés concernant le suivi des objets mal triés ne semblent pas se résoudre.,negatif,gestion_dechets,negatif_12,gestion_dechets_09,train,synthetique,15
+nlp_0012,"Franchement, les difficultés concernant la ventilation des espaces de travail me découragent.",negatif,qualite_air,negatif_14,qualite_air_03,train,synthetique,12
+nlp_0899,Les efforts engagés pour la série temporelle de particules fines me semblent fructueux.,positif,prevision_pm25,positif_16,prevision_pm25_07,test,synthetique,13
+nlp_0044,Il y a encore trop de problèmes liés à le suivi des capteurs urbains.,negatif,qualite_air,negatif_03,qualite_air_02,train,synthetique,14
+nlp_0043,Il y a encore trop de problèmes liés à les relevés de CO près du boulevard.,negatif,qualite_air,negatif_03,qualite_air_00,train,synthetique,16
+nlp_0330,Un historique des observations est disponible concernant le suivi des objets mal triés.,neutre,gestion_dechets,neutre_15,gestion_dechets_09,train,synthetique,13
+nlp_0168,C'est dommage que les progrès concernant le contrôle des prévisions à Gucheng soient aussi limités.,negatif,prevision_pm25,negatif_10,prevision_pm25_11,train,synthetique,15
+nlp_0786,Je ne trouve pas que les résultats concernant le classement des matériaux recyclables soient convaincants.,negatif,gestion_dechets,negatif_13,gestion_dechets_11,test,synthetique,15
+nlp_0542,Le bilan concernant la gestion des emballages en plastique est prometteur malgré les difficultés restantes.,positif,gestion_dechets,positif_19,gestion_dechets_02,train,synthetique,15
+nlp_0723,C'est une bonne nouvelle de constater ces progrès concernant les mesures de pollution en zone résidentielle.,positif,qualite_air,positif_03,qualite_air_11,val,synthetique,16
+nlp_0849,Je note les informations disponibles concernant la série temporelle de particules fines.,neutre,prevision_pm25,neutre_13,prevision_pm25_07,test,synthetique,12
+nlp_0179,"J'espérais une amélioration de la situation pour le graphique des concentrations prévues, mais ce n'est pas le cas.",negatif,prevision_pm25,negatif_19,prevision_pm25_02,train,synthetique,18
+nlp_0588,La situation concernant le contrôle des prévisions à Gucheng évolue dans le bon sens.,positif,prevision_pm25,positif_17,prevision_pm25_11,train,synthetique,14
+nlp_0791,"Malgré les efforts annoncés pour le classement des matériaux recyclables, je ne vois pas d'amélioration.",negatif,gestion_dechets,negatif_08,gestion_dechets_11,test,synthetique,15
+nlp_0598,Les résultats concernant le contrôle des prévisions à Gucheng sont vraiment encourageants.,positif,prevision_pm25,positif_01,prevision_pm25_11,train,synthetique,12
+nlp_0178,"J'espérais une amélioration de la situation pour le contrôle des prévisions à Gucheng, mais ce n'est pas le cas.",negatif,prevision_pm25,negatif_19,prevision_pm25_11,train,synthetique,19
+nlp_0696,La présentation comprend un point concernant la sensibilisation au tri des déchets.,neutre,gestion_dechets,neutre_16,gestion_dechets_10,val,synthetique,12
+nlp_0716,Le rapport indique la période étudiée concernant la surveillance des concentrations nocturnes.,neutre,prevision_pm25,neutre_10,prevision_pm25_10,val,synthetique,12
+nlp_0718,Le rapport indique la période étudiée concernant l'estimation du PM2.5 à l'heure suivante.,neutre,prevision_pm25,neutre_10,prevision_pm25_06,val,synthetique,13
+nlp_0384,Le suivi concernant le graphique des concentrations prévues est effectué à intervalles réguliers.,neutre,prevision_pm25,neutre_06,prevision_pm25_02,train,synthetique,13
+nlp_0258,Un historique des observations est disponible concernant les relevés de CO près du boulevard.,neutre,qualite_air,neutre_15,qualite_air_00,train,synthetique,14
+nlp_0443,"Il reste du travail concernant les relevés de CO près du boulevard, mais les avancées sont appréciables.",positif,qualite_air,positif_08,qualite_air_00,train,synthetique,17
+nlp_0336,Le tableau contient plusieurs observations concernant la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_12,gestion_dechets_12,train,synthetique,13
+nlp_0717,Le rapport indique la période étudiée concernant le suivi des variations horaires de PM2.5.,neutre,prevision_pm25,neutre_10,prevision_pm25_12,val,synthetique,14
+nlp_0016,Le bilan concernant la comparaison des stations de mesure me laisse une impression négative.,negatif,qualite_air,negatif_07,qualite_air_14,train,synthetique,14
+nlp_0004,Le dernier bilan concernant le suivi des capteurs urbains est plutôt alarmant.,negatif,qualite_air,negatif_15,qualite_air_02,train,synthetique,12
+nlp_0663,Ce que je constate concernant l'estimation du PM2.5 à l'heure suivante ne me rassure pas.,negatif,prevision_pm25,negatif_02,prevision_pm25_06,val,synthetique,15
+nlp_0257,Un historique des observations est disponible concernant la ventilation des espaces de travail.,neutre,qualite_air,neutre_15,qualite_air_03,train,synthetique,13
+nlp_0457,Les résultats concernant la ventilation des espaces de travail sont vraiment encourageants.,positif,qualite_air,positif_01,qualite_air_03,train,synthetique,12
+nlp_0479,Enfin des avancées concrètes concernant le suivi des capteurs urbains.,positif,qualite_air,positif_14,qualite_air_02,train,synthetique,10
+nlp_0774,Je ne trouve pas que les résultats concernant le bulletin local sur l'air soient convaincants.,negatif,qualite_air,negatif_13,qualite_air_05,test,synthetique,15
+nlp_0394,La synthèse hebdomadaire mentionne le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_05,prevision_pm25_02,train,synthetique,9
+nlp_0223,La prochaine étape consiste à examiner les données concernant les relevés de CO près du boulevard.,neutre,qualite_air,neutre_09,qualite_air_00,train,synthetique,16
+nlp_0530,Les résultats concernant le suivi des objets mal triés sont vraiment encourageants.,positif,gestion_dechets,positif_01,gestion_dechets_09,train,synthetique,12
+nlp_0458,Les résultats concernant les relevés de CO près du boulevard sont vraiment encourageants.,positif,qualite_air,positif_01,qualite_air_00,train,synthetique,13
+nlp_0425,Je trouve les initiatives concernant la surveillance de l'air autour des écoles rassurantes.,positif,qualite_air,positif_12,qualite_air_08,train,synthetique,13
+nlp_0325,La synthèse hebdomadaire mentionne le suivi des objets mal triés.,neutre,gestion_dechets,neutre_05,gestion_dechets_09,train,synthetique,10
+nlp_0535,On voit une vraie amélioration concernant le suivi des objets mal triés depuis le début du suivi.,positif,gestion_dechets,positif_10,gestion_dechets_09,train,synthetique,17
+nlp_0010,Je trouve les derniers résultats concernant la surveillance de l'air autour des écoles assez mauvais.,negatif,qualite_air,negatif_09,qualite_air_08,train,synthetique,15
+nlp_0250,Les informations concernant la surveillance de l'air autour des écoles sont regroupées dans un fichier.,neutre,qualite_air,neutre_11,qualite_air_08,train,synthetique,15
+nlp_0023,Les problèmes observés concernant les relevés de CO près du boulevard ne semblent pas se résoudre.,negatif,qualite_air,negatif_12,qualite_air_00,train,synthetique,16
+nlp_0357,Un nouveau relevé concernant le suivi des particules fines a été enregistré aujourd'hui.,neutre,prevision_pm25,neutre_08,prevision_pm25_01,train,synthetique,13
+nlp_0222,La prochaine étape consiste à examiner les données concernant la ventilation des espaces de travail.,neutre,qualite_air,neutre_09,qualite_air_03,train,synthetique,15
+nlp_0606,Le changement observé concernant la prévision horaire du PM2.5 me paraît utile et positif.,positif,prevision_pm25,positif_09,prevision_pm25_00,train,synthetique,14
+nlp_0773,Je ne trouve pas que les résultats concernant les contrôles des capteurs de CO soient convaincants.,negatif,qualite_air,negatif_13,qualite_air_09,test,synthetique,16
+nlp_0884,Les efforts engagés pour le tri du papier dans les bureaux me semblent fructueux.,positif,gestion_dechets,positif_16,gestion_dechets_06,test,synthetique,14
+nlp_0533,On voit une vraie amélioration concernant le traitement des déchets ménagers depuis le début du suivi.,positif,gestion_dechets,positif_10,gestion_dechets_04,train,synthetique,16
+nlp_0341,L'analyse concernant la collecte du verre dans les commerces est présentée sans conclusion dans ce document.,neutre,gestion_dechets,neutre_19,gestion_dechets_12,train,synthetique,16
+nlp_0750,Je trouve que la situation concernant le fonctionnement des points de collecte s'améliore nettement.,positif,gestion_dechets,positif_02,gestion_dechets_14,val,synthetique,14
+nlp_0524,Je suis agréablement surpris par les résultats concernant la séparation des déchets à la source.,positif,gestion_dechets,positif_05,gestion_dechets_13,train,synthetique,15
+nlp_0204,"On pourrait espérer mieux pour le graphique des concentrations prévues, la situation me déçoit.",negatif,prevision_pm25,negatif_11,prevision_pm25_02,train,synthetique,14
+nlp_0238,Les observations concernant les relevés de CO près du boulevard ont été ajoutées au tableau de suivi.,neutre,qualite_air,neutre_01,qualite_air_00,train,synthetique,17
+nlp_0094,Les problèmes observés concernant la séparation des déchets à la source ne semblent pas se résoudre.,negatif,gestion_dechets,negatif_12,gestion_dechets_13,train,synthetique,16
+nlp_0539,Le changement observé concernant la séparation des déchets à la source me paraît utile et positif.,positif,gestion_dechets,positif_09,gestion_dechets_13,train,synthetique,16
+nlp_0446,La situation concernant la comparaison des stations de mesure évolue dans le bon sens.,positif,qualite_air,positif_17,qualite_air_14,train,synthetique,14
+nlp_0683,La présentation comprend un point concernant les mesures de pollution en zone résidentielle.,neutre,qualite_air,neutre_16,qualite_air_11,val,synthetique,13
+nlp_0285,Les données concernant le suivi des objets mal triés seront examinées lors de la prochaine séance.,neutre,gestion_dechets,neutre_18,gestion_dechets_09,train,synthetique,16
+nlp_0185,Il y a encore trop de problèmes liés à la surveillance des épisodes de particules.,negatif,prevision_pm25,negatif_03,prevision_pm25_03,train,synthetique,15
+nlp_0800,La situation reste préoccupante quand on aborde le modèle de prévision des particules.,negatif,prevision_pm25,negatif_01,prevision_pm25_13,test,synthetique,13
+nlp_0435,Le dernier bilan concernant la surveillance de l'air autour des écoles me donne de l'espoir.,positif,qualite_air,positif_06,qualite_air_08,train,synthetique,15
+nlp_0736,C'est une bonne nouvelle de constater ces progrès concernant la sensibilisation au tri des déchets.,positif,gestion_dechets,positif_03,gestion_dechets_10,val,synthetique,15
+nlp_0154,"Franchement, les difficultés concernant le graphique des concentrations prévues me découragent.",negatif,prevision_pm25,negatif_14,prevision_pm25_02,train,synthetique,11
+nlp_0076,Je trouve les derniers résultats concernant la collecte du verre dans les commerces assez mauvais.,negatif,gestion_dechets,negatif_09,gestion_dechets_12,train,synthetique,15
+nlp_0880,Les efforts concernant la collecte des canettes en métal semblent enfin porter leurs fruits.,positif,gestion_dechets,positif_04,gestion_dechets_05,test,synthetique,14
+nlp_0555,Je suis plutôt optimiste après ce bilan concernant le suivi des objets mal triés.,positif,gestion_dechets,positif_15,gestion_dechets_09,train,synthetique,14
+nlp_0278,Une réunion est prévue pour discuter des informations concernant les relevés de CO près du boulevard.,neutre,qualite_air,neutre_02,qualite_air_00,train,synthetique,16
+nlp_0069,La situation concernant le suivi des capteurs urbains me paraît loin d'être acceptable.,negatif,qualite_air,negatif_18,qualite_air_02,train,synthetique,13
+nlp_0569,Je trouve plutôt satisfaisante l'évolution concernant le graphique des concentrations prévues.,positif,prevision_pm25,positif_07,prevision_pm25_02,train,synthetique,11
+nlp_0189,Je suis déçu par les résultats concernant le graphique des concentrations prévues.,negatif,prevision_pm25,negatif_00,prevision_pm25_02,train,synthetique,12
+nlp_0272,L'analyse concernant la ventilation des espaces de travail est présentée sans conclusion dans ce document.,neutre,qualite_air,neutre_19,qualite_air_03,train,synthetique,15
+nlp_0668,Les résultats concernant l'estimation du PM2.5 à l'heure suivante sont loin de ce que j'espérais.,negatif,prevision_pm25,negatif_04,prevision_pm25_06,val,synthetique,15
+nlp_0560,Je suis satisfait de la progression observée concernant le suivi des objets mal triés.,positif,gestion_dechets,positif_18,gestion_dechets_09,train,synthetique,14
+nlp_0237,Les observations concernant la ventilation des espaces de travail ont été ajoutées au tableau de suivi.,neutre,qualite_air,neutre_01,qualite_air_03,train,synthetique,16
+nlp_0089,Le bilan concernant la séparation des déchets à la source me laisse une impression négative.,negatif,gestion_dechets,negatif_07,gestion_dechets_13,train,synthetique,15
+nlp_0793,"Malgré les efforts annoncés pour le tri des bouteilles en verre, je ne vois pas d'amélioration.",negatif,gestion_dechets,negatif_08,gestion_dechets_00,test,synthetique,16
+nlp_0118,Je suis déçu par les résultats concernant le traitement des déchets ménagers.,negatif,gestion_dechets,negatif_00,gestion_dechets_04,train,synthetique,12
+nlp_0126,Je ne suis pas satisfait de la situation concernant la collecte du verre dans les commerces.,negatif,gestion_dechets,negatif_05,gestion_dechets_12,train,synthetique,16
+nlp_0738,C'est une bonne nouvelle de constater ces progrès concernant le ramassage des déchets dans le quartier.,positif,gestion_dechets,positif_03,gestion_dechets_08,val,synthetique,16
+nlp_0290,Un nouveau relevé concernant le suivi des objets mal triés a été enregistré aujourd'hui.,neutre,gestion_dechets,neutre_08,gestion_dechets_09,train,synthetique,14
+nlp_0239,Les observations concernant le suivi des capteurs urbains ont été ajoutées au tableau de suivi.,neutre,qualite_air,neutre_01,qualite_air_02,train,synthetique,15
+nlp_0001,Le dernier bilan concernant la comparaison des stations de mesure est plutôt alarmant.,negatif,qualite_air,negatif_15,qualite_air_14,train,synthetique,13
+nlp_0891,Les efforts concernant le bulletin de prévision des particules semblent enfin porter leurs fruits.,positif,prevision_pm25,positif_04,prevision_pm25_09,test,synthetique,14
+nlp_0602,On voit une vraie amélioration concernant le suivi des particules fines depuis le début du suivi.,positif,prevision_pm25,positif_10,prevision_pm25_01,train,synthetique,16
+nlp_0856,Je suis content des progrès réalisés concernant la qualité de l'air dans le quartier.,positif,qualite_air,positif_00,qualite_air_01,test,synthetique,14
+nlp_0396,Un historique des observations est disponible concernant la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_15,prevision_pm25_00,train,synthetique,12
+nlp_0536,Le changement observé concernant la collecte du verre dans les commerces me paraît utile et positif.,positif,gestion_dechets,positif_09,gestion_dechets_12,train,synthetique,16
+nlp_0127,Je ne suis pas satisfait de la situation concernant la gestion des emballages en plastique.,negatif,gestion_dechets,negatif_05,gestion_dechets_02,train,synthetique,15
+nlp_0279,Une réunion est prévue pour discuter des informations concernant le suivi des capteurs urbains.,neutre,qualite_air,neutre_02,qualite_air_02,train,synthetique,14
+nlp_0697,La présentation comprend un point concernant le rangement des bacs de tri.,neutre,gestion_dechets,neutre_16,gestion_dechets_03,val,synthetique,12
+nlp_0117,Je suis déçu par les résultats concernant la gestion des emballages en plastique.,negatif,gestion_dechets,negatif_00,gestion_dechets_02,train,synthetique,13
+nlp_0229,Le graphique présente les informations disponibles concernant le suivi des capteurs urbains.,neutre,qualite_air,neutre_07,qualite_air_02,train,synthetique,12
+nlp_0814,Le compte rendu comporte une section concernant le bulletin local sur l'air.,neutre,qualite_air,neutre_03,qualite_air_05,test,synthetique,12
+nlp_0661,Ce que je constate concernant la surveillance des concentrations nocturnes ne me rassure pas.,negatif,prevision_pm25,negatif_02,prevision_pm25_10,val,synthetique,14
+nlp_0058,Je ne suis pas satisfait de la situation concernant les relevés de CO près du boulevard.,negatif,qualite_air,negatif_05,qualite_air_00,train,synthetique,16
+nlp_0785,La situation reste préoccupante quand on aborde la collecte des canettes en métal.,negatif,gestion_dechets,negatif_01,gestion_dechets_05,test,synthetique,13
+nlp_0275,L'analyse concernant la surveillance de l'air autour des écoles est présentée sans conclusion dans ce document.,neutre,qualite_air,neutre_19,qualite_air_08,train,synthetique,16
+nlp_0319,Les informations concernant la séparation des déchets à la source sont regroupées dans un fichier.,neutre,gestion_dechets,neutre_11,gestion_dechets_13,train,synthetique,15
+nlp_0631,Ce que je constate concernant les mesures de gaz dans le centre-ville ne me rassure pas.,negatif,qualite_air,negatif_02,qualite_air_06,val,synthetique,16
+nlp_0145,Le dernier bilan concernant la surveillance des épisodes de particules est plutôt alarmant.,negatif,prevision_pm25,negatif_15,prevision_pm25_03,train,synthetique,13
+nlp_0714,La présentation comprend un point concernant le suivi des pics de concentration.,neutre,prevision_pm25,neutre_16,prevision_pm25_08,val,synthetique,12
+nlp_0596,Les résultats concernant la prévision horaire du PM2.5 sont vraiment encourageants.,positif,prevision_pm25,positif_01,prevision_pm25_00,train,synthetique,11
+nlp_0817,Je note les informations disponibles concernant le suivi de la pollution aux heures de pointe.,neutre,qualite_air,neutre_13,qualite_air_07,test,synthetique,15
+nlp_0782,La situation reste préoccupante quand on aborde la collecte des cartons.,negatif,gestion_dechets,negatif_01,gestion_dechets_01,test,synthetique,11
+nlp_0370,Le graphique présente les informations disponibles concernant la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_07,prevision_pm25_03,train,synthetique,13
+nlp_0269,Le tableau contient plusieurs observations concernant le suivi des capteurs urbains.,neutre,qualite_air,neutre_12,qualite_air_02,train,synthetique,11
+nlp_0629,Je suis satisfait de la progression observée concernant le graphique des concentrations prévues.,positif,prevision_pm25,positif_18,prevision_pm25_02,train,synthetique,13
+nlp_0308,Les observations concernant le traitement des déchets ménagers ont été ajoutées au tableau de suivi.,neutre,gestion_dechets,neutre_01,gestion_dechets_04,train,synthetique,15
+nlp_0424,Je trouve les initiatives concernant le suivi des capteurs urbains rassurantes.,positif,qualite_air,positif_12,qualite_air_02,train,synthetique,11
+nlp_0311,Le suivi concernant la collecte du verre dans les commerces est effectué à intervalles réguliers.,neutre,gestion_dechets,neutre_06,gestion_dechets_12,train,synthetique,15
+nlp_0355,Les données concernant la surveillance des épisodes de particules seront examinées lors de la prochaine séance.,neutre,prevision_pm25,neutre_18,prevision_pm25_03,train,synthetique,16
+nlp_0047,Je suis déçu par les résultats concernant la ventilation des espaces de travail.,negatif,qualite_air,negatif_00,qualite_air_03,train,synthetique,13
+nlp_0350,Une réunion est prévue pour discuter des informations concernant le suivi des objets mal triés.,neutre,gestion_dechets,neutre_02,gestion_dechets_09,train,synthetique,15
+nlp_0372,Ces données sont utilisées pour documenter le suivi des particules fines.,neutre,prevision_pm25,neutre_04,prevision_pm25_01,train,synthetique,11
+nlp_0480,Enfin des avancées concrètes concernant la surveillance de l'air autour des écoles.,positif,qualite_air,positif_14,qualite_air_08,train,synthetique,12
+nlp_0581,"Il reste du travail concernant la prévision horaire du PM2.5, mais les avancées sont appréciables.",positif,prevision_pm25,positif_08,prevision_pm25_00,train,synthetique,15
+nlp_0262,Le document du jour présente des informations concernant la ventilation des espaces de travail.,neutre,qualite_air,neutre_00,qualite_air_03,train,synthetique,14
+nlp_0196,Je ne suis pas satisfait de la situation concernant la prévision horaire du PM2.5.,negatif,prevision_pm25,negatif_05,prevision_pm25_00,train,synthetique,14
+nlp_0900,Les efforts engagés pour le modèle de prévision des particules me semblent fructueux.,positif,prevision_pm25,positif_16,prevision_pm25_13,test,synthetique,13
+nlp_0751,C'est une bonne nouvelle de constater ces progrès concernant la surveillance des concentrations nocturnes.,positif,prevision_pm25,positif_03,prevision_pm25_10,val,synthetique,14
+nlp_0108,"J'espérais une amélioration de la situation pour le traitement des déchets ménagers, mais ce n'est pas le cas.",negatif,gestion_dechets,negatif_19,gestion_dechets_04,train,synthetique,18
+nlp_0876,Les efforts concernant le classement des matériaux recyclables semblent enfin porter leurs fruits.,positif,gestion_dechets,positif_04,gestion_dechets_11,test,synthetique,13
+nlp_0060,Je ne suis pas satisfait de la situation concernant la surveillance de l'air autour des écoles.,negatif,qualite_air,negatif_05,qualite_air_08,train,synthetique,16
+nlp_0692,La comparaison concernant le rangement des bacs de tri porte sur deux périodes.,neutre,gestion_dechets,neutre_14,gestion_dechets_03,val,synthetique,13
+nlp_0264,Le document du jour présente des informations concernant le suivi des capteurs urbains.,neutre,qualite_air,neutre_00,qualite_air_02,train,synthetique,13
+nlp_0573,Le dernier bilan concernant le contrôle des prévisions à Gucheng me donne de l'espoir.,positif,prevision_pm25,positif_06,prevision_pm25_11,train,synthetique,14
+nlp_0101,"À mon avis, les difficultés concernant la collecte du verre dans les commerces deviennent inquiétantes.",negatif,gestion_dechets,negatif_06,gestion_dechets_12,train,synthetique,15
+nlp_0444,"Il reste du travail concernant le suivi des capteurs urbains, mais les avancées sont appréciables.",positif,qualite_air,positif_08,qualite_air_02,train,synthetique,15
+nlp_0491,Je trouve les initiatives concernant la collecte du verre dans les commerces rassurantes.,positif,gestion_dechets,positif_12,gestion_dechets_12,train,synthetique,13
+nlp_0612,Le bilan concernant le suivi des particules fines est prometteur malgré les difficultés restantes.,positif,prevision_pm25,positif_19,prevision_pm25_01,train,synthetique,14
+nlp_0807,"Malgré les efforts annoncés pour la comparaison du modèle avec la dernière mesure, je ne vois pas d'amélioration.",negatif,prevision_pm25,negatif_08,prevision_pm25_14,test,synthetique,18
+nlp_0799,La situation reste préoccupante quand on aborde la série temporelle de particules fines.,negatif,prevision_pm25,negatif_01,prevision_pm25_07,test,synthetique,13
+nlp_0170,C'est dommage que les progrès concernant la surveillance des épisodes de particules soient aussi limités.,negatif,prevision_pm25,negatif_10,prevision_pm25_03,train,synthetique,15
+nlp_0180,"J'espérais une amélioration de la situation pour la surveillance des épisodes de particules, mais ce n'est pas le cas.",negatif,prevision_pm25,negatif_19,prevision_pm25_03,train,synthetique,19
+nlp_0305,Ces données sont utilisées pour documenter le suivi des objets mal triés.,neutre,gestion_dechets,neutre_04,gestion_dechets_09,train,synthetique,12
+nlp_0342,L'analyse concernant la gestion des emballages en plastique est présentée sans conclusion dans ce document.,neutre,gestion_dechets,neutre_19,gestion_dechets_02,train,synthetique,15
+nlp_0868,Les efforts engagés pour les contrôles des capteurs de CO me semblent fructueux.,positif,qualite_air,positif_16,qualite_air_09,test,synthetique,13
+nlp_0150,Je trouve les derniers résultats concernant la surveillance des épisodes de particules assez mauvais.,negatif,prevision_pm25,negatif_09,prevision_pm25_03,train,synthetique,14
+nlp_0125,Je regrette le manque de progrès concernant le suivi des objets mal triés.,negatif,gestion_dechets,negatif_16,gestion_dechets_09,train,synthetique,13
+nlp_0709,La comparaison concernant le suivi des pics de concentration porte sur deux périodes.,neutre,prevision_pm25,neutre_14,prevision_pm25_08,val,synthetique,13
+nlp_0051,Je regrette le manque de progrès concernant la comparaison des stations de mesure.,negatif,qualite_air,negatif_16,qualite_air_14,train,synthetique,13
+nlp_0354,Les données concernant le graphique des concentrations prévues seront examinées lors de la prochaine séance.,neutre,prevision_pm25,neutre_18,prevision_pm25_02,train,synthetique,15
+nlp_0831,Je note les informations disponibles concernant le classement des matériaux recyclables.,neutre,gestion_dechets,neutre_13,gestion_dechets_11,test,synthetique,11
+nlp_0143,Le dernier bilan concernant le contrôle des prévisions à Gucheng est plutôt alarmant.,negatif,prevision_pm25,negatif_15,prevision_pm25_11,train,synthetique,13
+nlp_0471,Le bilan concernant la comparaison des stations de mesure est prometteur malgré les difficultés restantes.,positif,qualite_air,positif_19,qualite_air_14,train,synthetique,15
+nlp_0400,Un historique des observations est disponible concernant la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_15,prevision_pm25_03,train,synthetique,13
+nlp_0852,On a recensé les éléments disponibles concernant la comparaison du modèle avec la dernière mesure.,neutre,prevision_pm25,neutre_17,prevision_pm25_14,test,synthetique,15
+nlp_0321,La synthèse hebdomadaire mentionne la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_05,gestion_dechets_12,train,synthetique,11
+nlp_0020,Le bilan concernant la surveillance de l'air autour des écoles me laisse une impression négative.,negatif,qualite_air,negatif_07,qualite_air_08,train,synthetique,15
+nlp_0812,Le compte rendu comporte une section concernant le suivi de la pollution aux heures de pointe.,neutre,qualite_air,neutre_03,qualite_air_07,test,synthetique,16
+nlp_0713,La présentation comprend un point concernant l'estimation du PM2.5 à l'heure suivante.,neutre,prevision_pm25,neutre_16,prevision_pm25_06,val,synthetique,12
+nlp_0729,Les progrès constatés concernant les mesures atmosphériques près de la route méritent d'être salués.,positif,qualite_air,positif_11,qualite_air_04,val,synthetique,14
+nlp_0408,Le tableau contient plusieurs observations concernant le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_12,prevision_pm25_11,train,synthetique,12
+nlp_0822,On a recensé les éléments disponibles concernant le suivi de la pollution aux heures de pointe.,neutre,qualite_air,neutre_17,qualite_air_07,test,synthetique,16
+nlp_0039,"J'espérais une amélioration de la situation pour le suivi des capteurs urbains, mais ce n'est pas le cas.",negatif,qualite_air,negatif_19,qualite_air_02,train,synthetique,18
+nlp_0176,"J'espérais une amélioration de la situation pour la prévision horaire du PM2.5, mais ce n'est pas le cas.",negatif,prevision_pm25,negatif_19,prevision_pm25_00,train,synthetique,18
+nlp_0246,Les informations concernant la comparaison des stations de mesure sont regroupées dans un fichier.,neutre,qualite_air,neutre_11,qualite_air_14,train,synthetique,14
+nlp_0747,Je trouve que la situation concernant le rangement des bacs de tri s'améliore nettement.,positif,gestion_dechets,positif_02,gestion_dechets_03,val,synthetique,14
+nlp_0607,Le changement observé concernant le suivi des particules fines me paraît utile et positif.,positif,prevision_pm25,positif_09,prevision_pm25_01,train,synthetique,14
+nlp_0680,La comparaison concernant le relevé de température et d'humidité porte sur deux périodes.,neutre,qualite_air,neutre_14,qualite_air_10,val,synthetique,13
+nlp_0771,Je ne trouve pas que les résultats concernant la qualité de l'air dans le quartier soient convaincants.,negatif,qualite_air,negatif_13,qualite_air_01,test,synthetique,17
+nlp_0155,"Franchement, les difficultés concernant la surveillance des épisodes de particules me découragent.",negatif,prevision_pm25,negatif_14,prevision_pm25_03,train,synthetique,12
+nlp_0288,Un nouveau relevé concernant le traitement des déchets ménagers a été enregistré aujourd'hui.,neutre,gestion_dechets,neutre_08,gestion_dechets_04,train,synthetique,13
+nlp_0545,Le bilan concernant le suivi des objets mal triés est prometteur malgré les difficultés restantes.,positif,gestion_dechets,positif_19,gestion_dechets_09,train,synthetique,15
+nlp_0018,Le bilan concernant les relevés de CO près du boulevard me laisse une impression négative.,negatif,qualite_air,negatif_07,qualite_air_00,train,synthetique,15
+nlp_0128,Je ne suis pas satisfait de la situation concernant le traitement des déchets ménagers.,negatif,gestion_dechets,negatif_05,gestion_dechets_04,train,synthetique,14
+nlp_0323,La synthèse hebdomadaire mentionne le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_05,gestion_dechets_04,train,synthetique,9
+nlp_0256,Un historique des observations est disponible concernant la comparaison des stations de mesure.,neutre,qualite_air,neutre_15,qualite_air_14,train,synthetique,13
+nlp_0597,Les résultats concernant le suivi des particules fines sont vraiment encourageants.,positif,prevision_pm25,positif_01,prevision_pm25_01,train,synthetique,11
+nlp_0866,Les efforts engagés pour la qualité de l'air dans le quartier me semblent fructueux.,positif,qualite_air,positif_16,qualite_air_01,test,synthetique,14
+nlp_0191,Je regrette le manque de progrès concernant la prévision horaire du PM2.5.,negatif,prevision_pm25,negatif_16,prevision_pm25_00,train,synthetique,12
+nlp_0116,Je suis déçu par les résultats concernant la collecte du verre dans les commerces.,negatif,gestion_dechets,negatif_00,gestion_dechets_12,train,synthetique,14
+nlp_0558,Je suis satisfait de la progression observée concernant le traitement des déchets ménagers.,positif,gestion_dechets,positif_18,gestion_dechets_04,train,synthetique,13
+nlp_0181,Il y a encore trop de problèmes liés à la prévision horaire du PM2.5.,negatif,prevision_pm25,negatif_03,prevision_pm25_00,train,synthetique,14
+nlp_0302,Ces données sont utilisées pour documenter la gestion des emballages en plastique.,neutre,gestion_dechets,neutre_04,gestion_dechets_02,train,synthetique,12
+nlp_0685,La présentation comprend un point concernant le relevé de température et d'humidité.,neutre,qualite_air,neutre_16,qualite_air_10,val,synthetique,12
+nlp_0644,Les résultats obtenus pour les mesures atmosphériques près de la route suscitent beaucoup d'inquiétude.,negatif,qualite_air,negatif_17,qualite_air_04,val,synthetique,14
+nlp_0733,Je trouve que la situation concernant les mesures de pollution en zone résidentielle s'améliore nettement.,positif,qualite_air,positif_02,qualite_air_11,val,synthetique,15
+nlp_0621,Je suis plutôt optimiste après ce bilan concernant la prévision horaire du PM2.5.,positif,prevision_pm25,positif_15,prevision_pm25_00,train,synthetique,13
+nlp_0839,On a recensé les éléments disponibles concernant le tri du papier dans les bureaux.,neutre,gestion_dechets,neutre_17,gestion_dechets_06,test,synthetique,14
+nlp_0518,La situation concernant le traitement des déchets ménagers évolue dans le bon sens.,positif,gestion_dechets,positif_17,gestion_dechets_04,train,synthetique,13
+nlp_0885,Les efforts engagés pour la collecte des canettes en métal me semblent fructueux.,positif,gestion_dechets,positif_16,gestion_dechets_05,test,synthetique,13
+nlp_0046,Je suis déçu par les résultats concernant la comparaison des stations de mesure.,negatif,qualite_air,negatif_00,qualite_air_14,train,synthetique,13
+nlp_0815,Le compte rendu comporte une section concernant le suivi des variations de CO.,neutre,qualite_air,neutre_03,qualite_air_12,test,synthetique,13
+nlp_0158,Le bilan concernant le contrôle des prévisions à Gucheng me laisse une impression négative.,negatif,prevision_pm25,negatif_07,prevision_pm25_11,train,synthetique,14
+nlp_0671,Les résultats obtenus pour la surveillance des concentrations nocturnes suscitent beaucoup d'inquiétude.,negatif,prevision_pm25,negatif_17,prevision_pm25_10,val,synthetique,12
+nlp_0172,"À mon avis, les difficultés concernant le suivi des particules fines deviennent inquiétantes.",negatif,prevision_pm25,negatif_06,prevision_pm25_01,train,synthetique,13
+nlp_0017,Le bilan concernant la ventilation des espaces de travail me laisse une impression négative.,negatif,qualite_air,negatif_07,qualite_air_03,train,synthetique,14
+nlp_0512,"Il reste du travail concernant la gestion des emballages en plastique, mais les avancées sont appréciables.",positif,gestion_dechets,positif_08,gestion_dechets_02,train,synthetique,16
+nlp_0049,Je suis déçu par les résultats concernant le suivi des capteurs urbains.,negatif,qualite_air,negatif_00,qualite_air_02,train,synthetique,12
+nlp_0883,Les efforts engagés pour le tri des bouteilles en verre me semblent fructueux.,positif,gestion_dechets,positif_16,gestion_dechets_00,test,synthetique,13
+nlp_0756,Les progrès constatés concernant la surveillance des concentrations nocturnes méritent d'être salués.,positif,prevision_pm25,positif_11,prevision_pm25_10,val,synthetique,12
+nlp_0516,La situation concernant la collecte du verre dans les commerces évolue dans le bon sens.,positif,gestion_dechets,positif_17,gestion_dechets_12,train,synthetique,15
+nlp_0622,Je suis plutôt optimiste après ce bilan concernant le suivi des particules fines.,positif,prevision_pm25,positif_15,prevision_pm25_01,train,synthetique,13
+nlp_0481,Je suis plutôt optimiste après ce bilan concernant la comparaison des stations de mesure.,positif,qualite_air,positif_15,qualite_air_14,train,synthetique,14
+nlp_0284,Les données concernant la séparation des déchets à la source seront examinées lors de la prochaine séance.,neutre,gestion_dechets,neutre_18,gestion_dechets_13,train,synthetique,17
+nlp_0594,Je suis agréablement surpris par les résultats concernant le graphique des concentrations prévues.,positif,prevision_pm25,positif_05,prevision_pm25_02,train,synthetique,13
+nlp_0226,Le graphique présente les informations disponibles concernant la comparaison des stations de mesure.,neutre,qualite_air,neutre_07,qualite_air_14,train,synthetique,13
+nlp_0027,C'est dommage que les progrès concernant la ventilation des espaces de travail soient aussi limités.,negatif,qualite_air,negatif_10,qualite_air_03,train,synthetique,15
+nlp_0705,Le rapport indique la période étudiée concernant le fonctionnement des points de collecte.,neutre,gestion_dechets,neutre_10,gestion_dechets_14,val,synthetique,13
+nlp_0438,Les résultats concernant les relevés de CO près du boulevard sont meilleurs que je ne l'espérais.,positif,qualite_air,positif_13,qualite_air_00,train,synthetique,16
+nlp_0853,On a recensé les éléments disponibles concernant le suivi des erreurs de prévision.,neutre,prevision_pm25,neutre_17,prevision_pm25_05,test,synthetique,13
+nlp_0365,La prochaine étape consiste à examiner les données concernant la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_09,prevision_pm25_03,train,synthetique,15
+nlp_0230,Le graphique présente les informations disponibles concernant la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_07,qualite_air_08,train,synthetique,14
+nlp_0038,"J'espérais une amélioration de la situation pour les relevés de CO près du boulevard, mais ce n'est pas le cas.",negatif,qualite_air,negatif_19,qualite_air_00,train,synthetique,20
+nlp_0867,Les efforts engagés pour le suivi de la pollution aux heures de pointe me semblent fructueux.,positif,qualite_air,positif_16,qualite_air_07,test,synthetique,16
+nlp_0375,Ces données sont utilisées pour documenter la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_04,prevision_pm25_03,train,synthetique,12
+nlp_0470,Le changement observé concernant la surveillance de l'air autour des écoles me paraît utile et positif.,positif,qualite_air,positif_09,qualite_air_08,train,synthetique,16
+nlp_0869,Les efforts engagés pour le bulletin local sur l'air me semblent fructueux.,positif,qualite_air,positif_16,qualite_air_05,test,synthetique,12
+nlp_0765,Je trouve que la situation concernant la comparaison des prévisions avec les mesures s'améliore nettement.,positif,prevision_pm25,positif_02,prevision_pm25_04,val,synthetique,15
+nlp_0657,Les résultats obtenus pour le rangement des bacs de tri suscitent beaucoup d'inquiétude.,negatif,gestion_dechets,negatif_17,gestion_dechets_03,val,synthetique,13
+nlp_0195,Je regrette le manque de progrès concernant la surveillance des épisodes de particules.,negatif,prevision_pm25,negatif_16,prevision_pm25_03,train,synthetique,13
+nlp_0767,La situation reste préoccupante quand on aborde le suivi de la pollution aux heures de pointe.,negatif,qualite_air,negatif_01,qualite_air_07,test,synthetique,16
+nlp_0826,Le compte rendu comporte une section concernant le classement des matériaux recyclables.,neutre,gestion_dechets,neutre_03,gestion_dechets_11,test,synthetique,12
+nlp_0504,Le dernier bilan concernant la séparation des déchets à la source me donne de l'espoir.,positif,gestion_dechets,positif_06,gestion_dechets_13,train,synthetique,15
+nlp_0871,Je suis content des progrès réalisés concernant le classement des matériaux recyclables.,positif,gestion_dechets,positif_00,gestion_dechets_11,test,synthetique,12
+nlp_0865,Les efforts concernant le suivi des variations de CO semblent enfin porter leurs fruits.,positif,qualite_air,positif_04,qualite_air_12,test,synthetique,14
+nlp_0580,Les résultats concernant la surveillance des épisodes de particules sont meilleurs que je ne l'espérais.,positif,prevision_pm25,positif_13,prevision_pm25_03,train,synthetique,15
+nlp_0870,Les efforts engagés pour le suivi des variations de CO me semblent fructueux.,positif,qualite_air,positif_16,qualite_air_12,test,synthetique,13
+nlp_0163,Les problèmes observés concernant le contrôle des prévisions à Gucheng ne semblent pas se résoudre.,negatif,prevision_pm25,negatif_12,prevision_pm25_11,train,synthetique,15
+nlp_0636,Les résultats concernant les mesures de gaz dans le centre-ville sont loin de ce que j'espérais.,negatif,qualite_air,negatif_04,qualite_air_06,val,synthetique,16
+nlp_0153,"Franchement, les difficultés concernant le contrôle des prévisions à Gucheng me découragent.",negatif,prevision_pm25,negatif_14,prevision_pm25_11,train,synthetique,12
+nlp_0617,Enfin des avancées concrètes concernant le suivi des particules fines.,positif,prevision_pm25,positif_14,prevision_pm25_01,train,synthetique,10
+nlp_0635,Ce que je constate concernant le relevé de température et d'humidité ne me rassure pas.,negatif,qualite_air,negatif_02,qualite_air_10,val,synthetique,15
+nlp_0681,La présentation comprend un point concernant les mesures de gaz dans le centre-ville.,neutre,qualite_air,neutre_16,qualite_air_06,val,synthetique,13
+nlp_0112,Il y a encore trop de problèmes liés à la gestion des emballages en plastique.,negatif,gestion_dechets,negatif_03,gestion_dechets_02,train,synthetique,15
+nlp_0227,Le graphique présente les informations disponibles concernant la ventilation des espaces de travail.,neutre,qualite_air,neutre_07,qualite_air_03,train,synthetique,13
+nlp_0623,Je suis plutôt optimiste après ce bilan concernant le contrôle des prévisions à Gucheng.,positif,prevision_pm25,positif_15,prevision_pm25_11,train,synthetique,14
+nlp_0104,"À mon avis, les difficultés concernant la séparation des déchets à la source deviennent inquiétantes.",negatif,gestion_dechets,negatif_06,gestion_dechets_13,train,synthetique,15
+nlp_0422,Je trouve les initiatives concernant la ventilation des espaces de travail rassurantes.,positif,qualite_air,positif_12,qualite_air_03,train,synthetique,12
+nlp_0420,Une réunion est prévue pour discuter des informations concernant la surveillance des épisodes de particules.,neutre,prevision_pm25,neutre_02,prevision_pm25_03,train,synthetique,15
+nlp_0587,La situation concernant le suivi des particules fines évolue dans le bon sens.,positif,prevision_pm25,positif_17,prevision_pm25_01,train,synthetique,13
+nlp_0120,Je suis déçu par les résultats concernant le suivi des objets mal triés.,negatif,gestion_dechets,negatif_00,gestion_dechets_09,train,synthetique,13
+nlp_0054,Je regrette le manque de progrès concernant le suivi des capteurs urbains.,negatif,qualite_air,negatif_16,qualite_air_02,train,synthetique,12
+nlp_0152,"Franchement, les difficultés concernant le suivi des particules fines me découragent.",negatif,prevision_pm25,negatif_14,prevision_pm25_01,train,synthetique,11
+nlp_0404,Le document du jour présente des informations concernant le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_00,prevision_pm25_02,train,synthetique,13
+nlp_0848,Je note les informations disponibles concernant le suivi des erreurs de prévision.,neutre,prevision_pm25,neutre_13,prevision_pm25_05,test,synthetique,12
+nlp_0208,La situation concernant le contrôle des prévisions à Gucheng me paraît loin d'être acceptable.,negatif,prevision_pm25,negatif_18,prevision_pm25_11,train,synthetique,14
+nlp_0759,Les progrès constatés concernant le suivi des pics de concentration méritent d'être salués.,positif,prevision_pm25,positif_11,prevision_pm25_08,val,synthetique,13
+nlp_0854,On a recensé les éléments disponibles concernant la série temporelle de particules fines.,neutre,prevision_pm25,neutre_17,prevision_pm25_07,test,synthetique,13
+nlp_0009,Je trouve les derniers résultats concernant le suivi des capteurs urbains assez mauvais.,negatif,qualite_air,negatif_09,qualite_air_02,train,synthetique,13
+nlp_0760,Les progrès constatés concernant la comparaison des prévisions avec les mesures méritent d'être salués.,positif,prevision_pm25,positif_11,prevision_pm25_04,val,synthetique,14
+nlp_0037,"J'espérais une amélioration de la situation pour la ventilation des espaces de travail, mais ce n'est pas le cas.",negatif,qualite_air,negatif_19,qualite_air_03,train,synthetique,19
+nlp_0453,Je suis agréablement surpris par les résultats concernant les relevés de CO près du boulevard.,positif,qualite_air,positif_05,qualite_air_00,train,synthetique,15
+nlp_0254,La synthèse hebdomadaire mentionne le suivi des capteurs urbains.,neutre,qualite_air,neutre_05,qualite_air_02,train,synthetique,9
+nlp_0304,Ces données sont utilisées pour documenter la séparation des déchets à la source.,neutre,gestion_dechets,neutre_04,gestion_dechets_13,train,synthetique,13
+nlp_0673,Les résultats obtenus pour l'estimation du PM2.5 à l'heure suivante suscitent beaucoup d'inquiétude.,negatif,prevision_pm25,negatif_17,prevision_pm25_06,val,synthetique,13
+nlp_0572,Le dernier bilan concernant le suivi des particules fines me donne de l'espoir.,positif,prevision_pm25,positif_06,prevision_pm25_01,train,synthetique,13
+nlp_0624,Je suis plutôt optimiste après ce bilan concernant le graphique des concentrations prévues.,positif,prevision_pm25,positif_15,prevision_pm25_02,train,synthetique,13
+nlp_0690,Le rapport indique la période étudiée concernant le relevé de température et d'humidité.,neutre,qualite_air,neutre_10,qualite_air_10,val,synthetique,13
+nlp_0651,Les résultats concernant la sensibilisation au tri des déchets sont loin de ce que j'espérais.,negatif,gestion_dechets,negatif_04,gestion_dechets_10,val,synthetique,15
+nlp_0263,Le document du jour présente des informations concernant les relevés de CO près du boulevard.,neutre,qualite_air,neutre_00,qualite_air_00,train,synthetique,15
+nlp_0611,Le bilan concernant la prévision horaire du PM2.5 est prometteur malgré les difficultés restantes.,positif,prevision_pm25,positif_19,prevision_pm25_00,train,synthetique,14
+nlp_0298,Le graphique présente les informations disponibles concernant le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_07,gestion_dechets_04,train,synthetique,12
+nlp_0415,L'analyse concernant la surveillance des épisodes de particules est présentée sans conclusion dans ce document.,neutre,prevision_pm25,neutre_19,prevision_pm25_03,train,synthetique,15
+nlp_0151,"Franchement, les difficultés concernant la prévision horaire du PM2.5 me découragent.",negatif,prevision_pm25,negatif_14,prevision_pm25_00,train,synthetique,11
+nlp_0711,La présentation comprend un point concernant la surveillance des concentrations nocturnes.,neutre,prevision_pm25,neutre_16,prevision_pm25_10,val,synthetique,11
+nlp_0797,La situation reste préoccupante quand on aborde la comparaison du modèle avec la dernière mesure.,negatif,prevision_pm25,negatif_01,prevision_pm25_14,test,synthetique,15
+nlp_0551,Je suis plutôt optimiste après ce bilan concernant la collecte du verre dans les commerces.,positif,gestion_dechets,positif_15,gestion_dechets_12,train,synthetique,15
+nlp_0489,Je suis satisfait de la progression observée concernant le suivi des capteurs urbains.,positif,qualite_air,positif_18,qualite_air_02,train,synthetique,13
+nlp_0148,Je trouve les derniers résultats concernant le contrôle des prévisions à Gucheng assez mauvais.,negatif,prevision_pm25,negatif_09,prevision_pm25_11,train,synthetique,14
+nlp_0147,Je trouve les derniers résultats concernant le suivi des particules fines assez mauvais.,negatif,prevision_pm25,negatif_09,prevision_pm25_01,train,synthetique,13
+nlp_0652,Les résultats concernant le rangement des bacs de tri sont loin de ce que j'espérais.,negatif,gestion_dechets,negatif_04,gestion_dechets_03,val,synthetique,15
+nlp_0834,Je note les informations disponibles concernant le tri du papier dans les bureaux.,neutre,gestion_dechets,neutre_13,gestion_dechets_06,test,synthetique,13
+nlp_0667,Les résultats concernant le suivi des variations horaires de PM2.5 sont loin de ce que j'espérais.,negatif,prevision_pm25,negatif_04,prevision_pm25_12,val,synthetique,16
+nlp_0349,Une réunion est prévue pour discuter des informations concernant la séparation des déchets à la source.,neutre,gestion_dechets,neutre_02,gestion_dechets_13,train,synthetique,16
+nlp_0464,On voit une vraie amélioration concernant le suivi des capteurs urbains depuis le début du suivi.,positif,qualite_air,positif_10,qualite_air_02,train,synthetique,16
+nlp_0326,Un historique des observations est disponible concernant la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_15,gestion_dechets_12,train,synthetique,14
+nlp_0187,Je suis déçu par les résultats concernant le suivi des particules fines.,negatif,prevision_pm25,negatif_00,prevision_pm25_01,train,synthetique,12
+nlp_0124,Je regrette le manque de progrès concernant la séparation des déchets à la source.,negatif,gestion_dechets,negatif_16,gestion_dechets_13,train,synthetique,14
+nlp_0766,La situation reste préoccupante quand on aborde la qualité de l'air dans le quartier.,negatif,qualite_air,negatif_01,qualite_air_01,test,synthetique,14
+nlp_0609,Le changement observé concernant le graphique des concentrations prévues me paraît utile et positif.,positif,prevision_pm25,positif_09,prevision_pm25_02,train,synthetique,14
+nlp_0144,Le dernier bilan concernant le graphique des concentrations prévues est plutôt alarmant.,negatif,prevision_pm25,negatif_15,prevision_pm25_02,train,synthetique,12
+nlp_0860,Je suis content des progrès réalisés concernant le suivi des variations de CO.,positif,qualite_air,positif_00,qualite_air_12,test,synthetique,13
+nlp_0198,Je ne suis pas satisfait de la situation concernant le contrôle des prévisions à Gucheng.,negatif,prevision_pm25,negatif_05,prevision_pm25_11,train,synthetique,15
+nlp_0610,Le changement observé concernant la surveillance des épisodes de particules me paraît utile et positif.,positif,prevision_pm25,positif_09,prevision_pm25_03,train,synthetique,15
+nlp_0280,Une réunion est prévue pour discuter des informations concernant la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_02,qualite_air_08,train,synthetique,16
+nlp_0294,La prochaine étape consiste à examiner les données concernant la séparation des déchets à la source.,neutre,gestion_dechets,neutre_09,gestion_dechets_13,train,synthetique,16
+nlp_0401,Le document du jour présente des informations concernant la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_00,prevision_pm25_00,train,synthetique,13
+nlp_0123,Je regrette le manque de progrès concernant le traitement des déchets ménagers.,negatif,gestion_dechets,negatif_16,gestion_dechets_04,train,synthetique,12
+nlp_0184,Il y a encore trop de problèmes liés à le graphique des concentrations prévues.,negatif,prevision_pm25,negatif_03,prevision_pm25_02,train,synthetique,14
+nlp_0203,"On pourrait espérer mieux pour le contrôle des prévisions à Gucheng, la situation me déçoit.",negatif,prevision_pm25,negatif_11,prevision_pm25_11,train,synthetique,15
+nlp_0439,Les résultats concernant le suivi des capteurs urbains sont meilleurs que je ne l'espérais.,positif,qualite_air,positif_13,qualite_air_02,train,synthetique,14
+nlp_0247,Les informations concernant la ventilation des espaces de travail sont regroupées dans un fichier.,neutre,qualite_air,neutre_11,qualite_air_03,train,synthetique,14
+nlp_0416,Une réunion est prévue pour discuter des informations concernant la prévision horaire du PM2.5.,neutre,prevision_pm25,neutre_02,prevision_pm25_00,train,synthetique,14
+nlp_0796,La situation reste préoccupante quand on aborde le bulletin de prévision des particules.,negatif,prevision_pm25,negatif_01,prevision_pm25_09,test,synthetique,13
+nlp_0130,Je ne suis pas satisfait de la situation concernant le suivi des objets mal triés.,negatif,gestion_dechets,negatif_05,gestion_dechets_09,train,synthetique,15
+nlp_0638,Les résultats concernant les mesures de pollution en zone résidentielle sont loin de ce que j'espérais.,negatif,qualite_air,negatif_04,qualite_air_11,val,synthetique,16
+nlp_0403,Le document du jour présente des informations concernant le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_00,prevision_pm25_11,train,synthetique,14
+nlp_0707,La comparaison concernant le suivi des variations horaires de PM2.5 porte sur deux périodes.,neutre,prevision_pm25,neutre_14,prevision_pm25_12,val,synthetique,14
+nlp_0695,La comparaison concernant le fonctionnement des points de collecte porte sur deux périodes.,neutre,gestion_dechets,neutre_14,gestion_dechets_14,val,synthetique,13
+nlp_0818,Je note les informations disponibles concernant les contrôles des capteurs de CO.,neutre,qualite_air,neutre_13,qualite_air_09,test,synthetique,12
+nlp_0220,Un nouveau relevé concernant la surveillance de l'air autour des écoles a été enregistré aujourd'hui.,neutre,qualite_air,neutre_08,qualite_air_08,train,synthetique,15
+nlp_0642,Les résultats obtenus pour les relevés à proximité du trafic suscitent beaucoup d'inquiétude.,negatif,qualite_air,negatif_17,qualite_air_13,val,synthetique,13
+nlp_0820,Je note les informations disponibles concernant le suivi des variations de CO.,neutre,qualite_air,neutre_13,qualite_air_12,test,synthetique,12
+nlp_0678,La comparaison concernant les mesures de pollution en zone résidentielle porte sur deux périodes.,neutre,qualite_air,neutre_14,qualite_air_11,val,synthetique,14
+nlp_0823,On a recensé les éléments disponibles concernant les contrôles des capteurs de CO.,neutre,qualite_air,neutre_17,qualite_air_09,test,synthetique,13
+nlp_0625,Je suis plutôt optimiste après ce bilan concernant la surveillance des épisodes de particules.,positif,prevision_pm25,positif_15,prevision_pm25_03,train,synthetique,14
+nlp_0754,C'est une bonne nouvelle de constater ces progrès concernant le suivi des pics de concentration.,positif,prevision_pm25,positif_03,prevision_pm25_08,val,synthetique,15
+nlp_0686,Le rapport indique la période étudiée concernant les mesures de gaz dans le centre-ville.,neutre,qualite_air,neutre_10,qualite_air_06,val,synthetique,14
+nlp_0387,Les informations concernant le suivi des particules fines sont regroupées dans un fichier.,neutre,prevision_pm25,neutre_11,prevision_pm25_01,train,synthetique,13
+nlp_0873,Je suis content des progrès réalisés concernant le tri des bouteilles en verre.,positif,gestion_dechets,positif_00,gestion_dechets_00,test,synthetique,13
+nlp_0510,Les résultats concernant le suivi des objets mal triés sont meilleurs que je ne l'espérais.,positif,gestion_dechets,positif_13,gestion_dechets_09,train,synthetique,15
+nlp_0268,Le tableau contient plusieurs observations concernant les relevés de CO près du boulevard.,neutre,qualite_air,neutre_12,qualite_air_00,train,synthetique,13
+nlp_0755,C'est une bonne nouvelle de constater ces progrès concernant la comparaison des prévisions avec les mesures.,positif,prevision_pm25,positif_03,prevision_pm25_04,val,synthetique,16
+nlp_0442,"Il reste du travail concernant la ventilation des espaces de travail, mais les avancées sont appréciables.",positif,qualite_air,positif_08,qualite_air_03,train,synthetique,16
+nlp_0497,Je trouve plutôt satisfaisante l'évolution concernant la gestion des emballages en plastique.,positif,gestion_dechets,positif_07,gestion_dechets_02,train,synthetique,12
+nlp_0113,Il y a encore trop de problèmes liés à le traitement des déchets ménagers.,negatif,gestion_dechets,negatif_03,gestion_dechets_04,train,synthetique,14
+nlp_0233,Ces données sont utilisées pour documenter les relevés de CO près du boulevard.,neutre,qualite_air,neutre_04,qualite_air_00,train,synthetique,13
+nlp_0781,La situation reste préoccupante quand on aborde le classement des matériaux recyclables.,negatif,gestion_dechets,negatif_01,gestion_dechets_11,test,synthetique,12
+nlp_0608,Le changement observé concernant le contrôle des prévisions à Gucheng me paraît utile et positif.,positif,prevision_pm25,positif_09,prevision_pm25_11,train,synthetique,15
+nlp_0672,Les résultats obtenus pour le suivi des variations horaires de PM2.5 suscitent beaucoup d'inquiétude.,negatif,prevision_pm25,negatif_17,prevision_pm25_12,val,synthetique,14
+nlp_0374,Ces données sont utilisées pour documenter le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_04,prevision_pm25_02,train,synthetique,11
+nlp_0882,Les efforts engagés pour la collecte des cartons me semblent fructueux.,positif,gestion_dechets,positif_16,gestion_dechets_01,test,synthetique,11
+nlp_0758,Les progrès constatés concernant l'estimation du PM2.5 à l'heure suivante méritent d'être salués.,positif,prevision_pm25,positif_11,prevision_pm25_06,val,synthetique,13
+nlp_0234,Ces données sont utilisées pour documenter le suivi des capteurs urbains.,neutre,qualite_air,neutre_04,qualite_air_02,train,synthetique,11
+nlp_0708,La comparaison concernant l'estimation du PM2.5 à l'heure suivante porte sur deux périodes.,neutre,prevision_pm25,neutre_14,prevision_pm25_06,val,synthetique,13
+nlp_0677,La comparaison concernant les relevés à proximité du trafic porte sur deux périodes.,neutre,qualite_air,neutre_14,qualite_air_13,val,synthetique,13
+nlp_0318,Les informations concernant le traitement des déchets ménagers sont regroupées dans un fichier.,neutre,gestion_dechets,neutre_11,gestion_dechets_04,train,synthetique,13
+nlp_0649,Ce que je constate concernant la récupération des emballages usagés ne me rassure pas.,negatif,gestion_dechets,negatif_02,gestion_dechets_07,val,synthetique,14
+nlp_0411,L'analyse concernant la prévision horaire du PM2.5 est présentée sans conclusion dans ce document.,neutre,prevision_pm25,neutre_19,prevision_pm25_00,train,synthetique,14
+nlp_0874,Je suis content des progrès réalisés concernant le tri du papier dans les bureaux.,positif,gestion_dechets,positif_00,gestion_dechets_06,test,synthetique,14
+nlp_0359,Un nouveau relevé concernant le graphique des concentrations prévues a été enregistré aujourd'hui.,neutre,prevision_pm25,neutre_08,prevision_pm25_02,train,synthetique,13
+nlp_0259,Un historique des observations est disponible concernant le suivi des capteurs urbains.,neutre,qualite_air,neutre_15,qualite_air_02,train,synthetique,12
+nlp_0628,Je suis satisfait de la progression observée concernant le contrôle des prévisions à Gucheng.,positif,prevision_pm25,positif_18,prevision_pm25_11,train,synthetique,14
+nlp_0633,Ce que je constate concernant les mesures de pollution en zone résidentielle ne me rassure pas.,negatif,qualite_air,negatif_02,qualite_air_11,val,synthetique,16
+nlp_0283,Les données concernant le traitement des déchets ménagers seront examinées lors de la prochaine séance.,neutre,gestion_dechets,neutre_18,gestion_dechets_04,train,synthetique,15
+nlp_0377,Les observations concernant le suivi des particules fines ont été ajoutées au tableau de suivi.,neutre,prevision_pm25,neutre_01,prevision_pm25_01,train,synthetique,15
+nlp_0385,Le suivi concernant la surveillance des épisodes de particules est effectué à intervalles réguliers.,neutre,prevision_pm25,neutre_06,prevision_pm25_03,train,synthetique,14
+nlp_0225,La prochaine étape consiste à examiner les données concernant la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_09,qualite_air_08,train,synthetique,16
+nlp_0855,On a recensé les éléments disponibles concernant le modèle de prévision des particules.,neutre,prevision_pm25,neutre_17,prevision_pm25_13,test,synthetique,13
+nlp_0737,C'est une bonne nouvelle de constater ces progrès concernant le rangement des bacs de tri.,positif,gestion_dechets,positif_03,gestion_dechets_03,val,synthetique,15
+nlp_0473,Le bilan concernant les relevés de CO près du boulevard est prometteur malgré les difficultés restantes.,positif,qualite_air,positif_19,qualite_air_00,train,synthetique,16
+nlp_0348,Une réunion est prévue pour discuter des informations concernant le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_02,gestion_dechets_04,train,synthetique,14
+nlp_0506,Les résultats concernant la collecte du verre dans les commerces sont meilleurs que je ne l'espérais.,positif,gestion_dechets,positif_13,gestion_dechets_12,train,synthetique,16
+nlp_0640,Les résultats concernant le relevé de température et d'humidité sont loin de ce que j'espérais.,negatif,qualite_air,negatif_04,qualite_air_10,val,synthetique,15
+nlp_0888,Je suis content des progrès réalisés concernant le suivi des erreurs de prévision.,positif,prevision_pm25,positif_00,prevision_pm25_05,test,synthetique,13
+nlp_0850,Je note les informations disponibles concernant le modèle de prévision des particules.,neutre,prevision_pm25,neutre_13,prevision_pm25_13,test,synthetique,12
+nlp_0811,Le compte rendu comporte une section concernant la qualité de l'air dans le quartier.,neutre,qualite_air,neutre_03,qualite_air_01,test,synthetique,14
+nlp_0620,Enfin des avancées concrètes concernant la surveillance des épisodes de particules.,positif,prevision_pm25,positif_14,prevision_pm25_03,train,synthetique,11
+nlp_0768,La situation reste préoccupante quand on aborde les contrôles des capteurs de CO.,negatif,qualite_air,negatif_01,qualite_air_09,test,synthetique,13
+nlp_0646,Ce que je constate concernant la sensibilisation au tri des déchets ne me rassure pas.,negatif,gestion_dechets,negatif_02,gestion_dechets_10,val,synthetique,15
+nlp_0761,Je trouve que la situation concernant la surveillance des concentrations nocturnes s'améliore nettement.,positif,prevision_pm25,positif_02,prevision_pm25_10,val,synthetique,13
+nlp_0557,Je suis satisfait de la progression observée concernant la gestion des emballages en plastique.,positif,gestion_dechets,positif_18,gestion_dechets_02,train,synthetique,14
+nlp_0859,Je suis content des progrès réalisés concernant le bulletin local sur l'air.,positif,qualite_air,positif_00,qualite_air_05,test,synthetique,12
+nlp_0578,Les résultats concernant le contrôle des prévisions à Gucheng sont meilleurs que je ne l'espérais.,positif,prevision_pm25,positif_13,prevision_pm25_11,train,synthetique,15
+nlp_0086,Le bilan concernant la collecte du verre dans les commerces me laisse une impression négative.,negatif,gestion_dechets,negatif_07,gestion_dechets_12,train,synthetique,15
+nlp_0243,Le suivi concernant les relevés de CO près du boulevard est effectué à intervalles réguliers.,neutre,qualite_air,neutre_06,qualite_air_00,train,synthetique,15
+nlp_0699,La présentation comprend un point concernant la récupération des emballages usagés.,neutre,gestion_dechets,neutre_16,gestion_dechets_07,val,synthetique,11
+nlp_0160,Le bilan concernant la surveillance des épisodes de particules me laisse une impression négative.,negatif,prevision_pm25,negatif_07,prevision_pm25_03,train,synthetique,14
+nlp_0525,Je suis agréablement surpris par les résultats concernant le suivi des objets mal triés.,positif,gestion_dechets,positif_05,gestion_dechets_09,train,synthetique,14
+nlp_0036,"J'espérais une amélioration de la situation pour la comparaison des stations de mesure, mais ce n'est pas le cas.",negatif,qualite_air,negatif_19,qualite_air_14,train,synthetique,19
+nlp_0541,Le bilan concernant la collecte du verre dans les commerces est prometteur malgré les difficultés restantes.,positif,gestion_dechets,positif_19,gestion_dechets_12,train,synthetique,16
+nlp_0171,"À mon avis, les difficultés concernant la prévision horaire du PM2.5 deviennent inquiétantes.",negatif,prevision_pm25,negatif_06,prevision_pm25_00,train,synthetique,13
+nlp_0655,Les résultats concernant le fonctionnement des points de collecte sont loin de ce que j'espérais.,negatif,gestion_dechets,negatif_04,gestion_dechets_14,val,synthetique,15
+nlp_0878,Les efforts concernant le tri des bouteilles en verre semblent enfin porter leurs fruits.,positif,gestion_dechets,positif_04,gestion_dechets_00,test,synthetique,14
+nlp_0762,Je trouve que la situation concernant le suivi des variations horaires de PM2.5 s'améliore nettement.,positif,prevision_pm25,positif_02,prevision_pm25_12,val,synthetique,15
+nlp_0847,Je note les informations disponibles concernant la comparaison du modèle avec la dernière mesure.,neutre,prevision_pm25,neutre_13,prevision_pm25_14,test,synthetique,14
+nlp_0734,Je trouve que la situation concernant les mesures atmosphériques près de la route s'améliore nettement.,positif,qualite_air,positif_02,qualite_air_04,val,synthetique,15
+nlp_0096,C'est dommage que les progrès concernant la collecte du verre dans les commerces soient aussi limités.,negatif,gestion_dechets,negatif_10,gestion_dechets_12,train,synthetique,16
+nlp_0564,Je trouve les initiatives concernant le graphique des concentrations prévues rassurantes.,positif,prevision_pm25,positif_12,prevision_pm25_02,train,synthetique,11
+nlp_0241,Le suivi concernant la comparaison des stations de mesure est effectué à intervalles réguliers.,neutre,qualite_air,neutre_06,qualite_air_14,train,synthetique,14
+nlp_0575,Le dernier bilan concernant la surveillance des épisodes de particules me donne de l'espoir.,positif,prevision_pm25,positif_06,prevision_pm25_03,train,synthetique,14
+nlp_0691,La comparaison concernant la sensibilisation au tri des déchets porte sur deux périodes.,neutre,gestion_dechets,neutre_14,gestion_dechets_10,val,synthetique,13
+nlp_0461,On voit une vraie amélioration concernant la comparaison des stations de mesure depuis le début du suivi.,positif,qualite_air,positif_10,qualite_air_14,train,synthetique,17
+nlp_0554,Je suis plutôt optimiste après ce bilan concernant la séparation des déchets à la source.,positif,gestion_dechets,positif_15,gestion_dechets_13,train,synthetique,15
+nlp_0787,Je ne trouve pas que les résultats concernant la collecte des cartons soient convaincants.,negatif,gestion_dechets,negatif_13,gestion_dechets_01,test,synthetique,14
+nlp_0207,La situation concernant le suivi des particules fines me paraît loin d'être acceptable.,negatif,prevision_pm25,negatif_18,prevision_pm25_01,train,synthetique,13
+nlp_0393,La synthèse hebdomadaire mentionne le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_05,prevision_pm25_11,train,synthetique,10
+nlp_0398,Un historique des observations est disponible concernant le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_15,prevision_pm25_11,train,synthetique,13
+nlp_0763,Je trouve que la situation concernant l'estimation du PM2.5 à l'heure suivante s'améliore nettement.,positif,prevision_pm25,positif_02,prevision_pm25_06,val,synthetique,14
+nlp_0218,Un nouveau relevé concernant les relevés de CO près du boulevard a été enregistré aujourd'hui.,neutre,qualite_air,neutre_08,qualite_air_00,train,synthetique,15
+nlp_0005,Le dernier bilan concernant la surveillance de l'air autour des écoles est plutôt alarmant.,negatif,qualite_air,negatif_15,qualite_air_08,train,synthetique,14
+nlp_0643,Les résultats obtenus pour les mesures de pollution en zone résidentielle suscitent beaucoup d'inquiétude.,negatif,qualite_air,negatif_17,qualite_air_11,val,synthetique,14
+nlp_0805,Je ne trouve pas que les résultats concernant le modèle de prévision des particules soient convaincants.,negatif,prevision_pm25,negatif_13,prevision_pm25_13,test,synthetique,16
+nlp_0613,Le bilan concernant le contrôle des prévisions à Gucheng est prometteur malgré les difficultés restantes.,positif,prevision_pm25,positif_19,prevision_pm25_11,train,synthetique,15
+nlp_0739,C'est une bonne nouvelle de constater ces progrès concernant la récupération des emballages usagés.,positif,gestion_dechets,positif_03,gestion_dechets_07,val,synthetique,14
+nlp_0547,Enfin des avancées concrètes concernant la gestion des emballages en plastique.,positif,gestion_dechets,positif_14,gestion_dechets_02,train,synthetique,11
+nlp_0726,Les progrès constatés concernant les mesures de gaz dans le centre-ville méritent d'être salués.,positif,qualite_air,positif_11,qualite_air_06,val,synthetique,14
+nlp_0684,La présentation comprend un point concernant les mesures atmosphériques près de la route.,neutre,qualite_air,neutre_16,qualite_air_04,val,synthetique,13
+nlp_0099,C'est dommage que les progrès concernant la séparation des déchets à la source soient aussi limités.,negatif,gestion_dechets,negatif_10,gestion_dechets_13,train,synthetique,16
+nlp_0728,Les progrès constatés concernant les mesures de pollution en zone résidentielle méritent d'être salués.,positif,qualite_air,positif_11,qualite_air_11,val,synthetique,14
+nlp_0574,Le dernier bilan concernant le graphique des concentrations prévues me donne de l'espoir.,positif,prevision_pm25,positif_06,prevision_pm25_02,train,synthetique,13
+nlp_0407,Le tableau contient plusieurs observations concernant le suivi des particules fines.,neutre,prevision_pm25,neutre_12,prevision_pm25_01,train,synthetique,11
+nlp_0503,Le dernier bilan concernant le traitement des déchets ménagers me donne de l'espoir.,positif,gestion_dechets,positif_06,gestion_dechets_04,train,synthetique,13
+nlp_0048,Je suis déçu par les résultats concernant les relevés de CO près du boulevard.,negatif,qualite_air,negatif_00,qualite_air_00,train,synthetique,14
+nlp_0033,"À mon avis, les difficultés concernant les relevés de CO près du boulevard deviennent inquiétantes.",negatif,qualite_air,negatif_06,qualite_air_00,train,synthetique,15
+nlp_0201,"On pourrait espérer mieux pour la prévision horaire du PM2.5, la situation me déçoit.",negatif,prevision_pm25,negatif_11,prevision_pm25_00,train,synthetique,14
+nlp_0135,"On pourrait espérer mieux pour le suivi des objets mal triés, la situation me déçoit.",negatif,gestion_dechets,negatif_11,gestion_dechets_09,train,synthetique,15
+nlp_0028,C'est dommage que les progrès concernant les relevés de CO près du boulevard soient aussi limités.,negatif,qualite_air,negatif_10,qualite_air_00,train,synthetique,16
+nlp_0789,Je ne trouve pas que les résultats concernant le tri du papier dans les bureaux soient convaincants.,negatif,gestion_dechets,negatif_13,gestion_dechets_06,test,synthetique,17
+nlp_0231,Ces données sont utilisées pour documenter la comparaison des stations de mesure.,neutre,qualite_air,neutre_04,qualite_air_14,train,synthetique,12
+nlp_0490,Je suis satisfait de la progression observée concernant la surveillance de l'air autour des écoles.,positif,qualite_air,positif_18,qualite_air_08,train,synthetique,15
+nlp_0379,Les observations concernant le graphique des concentrations prévues ont été ajoutées au tableau de suivi.,neutre,prevision_pm25,neutre_01,prevision_pm25_02,train,synthetique,15
+nlp_0289,Un nouveau relevé concernant la séparation des déchets à la source a été enregistré aujourd'hui.,neutre,gestion_dechets,neutre_08,gestion_dechets_13,train,synthetique,15
+nlp_0419,Une réunion est prévue pour discuter des informations concernant le graphique des concentrations prévues.,neutre,prevision_pm25,neutre_02,prevision_pm25_02,train,synthetique,14
+nlp_0675,Les résultats obtenus pour la comparaison des prévisions avec les mesures suscitent beaucoup d'inquiétude.,negatif,prevision_pm25,negatif_17,prevision_pm25_04,val,synthetique,14
+nlp_0392,La synthèse hebdomadaire mentionne le suivi des particules fines.,neutre,prevision_pm25,neutre_05,prevision_pm25_01,train,synthetique,9
+nlp_0593,Je suis agréablement surpris par les résultats concernant le contrôle des prévisions à Gucheng.,positif,prevision_pm25,positif_05,prevision_pm25_11,train,synthetique,14
+nlp_0499,Je trouve plutôt satisfaisante l'évolution concernant la séparation des déchets à la source.,positif,gestion_dechets,positif_07,gestion_dechets_13,train,synthetique,13
+nlp_0139,La situation concernant la séparation des déchets à la source me paraît loin d'être acceptable.,negatif,gestion_dechets,negatif_18,gestion_dechets_13,train,synthetique,15
+nlp_0063,"On pourrait espérer mieux pour les relevés de CO près du boulevard, la situation me déçoit.",negatif,qualite_air,negatif_11,qualite_air_00,train,synthetique,16
+nlp_0472,Le bilan concernant la ventilation des espaces de travail est prometteur malgré les difficultés restantes.,positif,qualite_air,positif_19,qualite_air_03,train,synthetique,15
+nlp_0648,Ce que je constate concernant le ramassage des déchets dans le quartier ne me rassure pas.,negatif,gestion_dechets,negatif_02,gestion_dechets_08,val,synthetique,16
+nlp_0129,Je ne suis pas satisfait de la situation concernant la séparation des déchets à la source.,negatif,gestion_dechets,negatif_05,gestion_dechets_13,train,synthetique,16
+nlp_0877,Les efforts concernant la collecte des cartons semblent enfin porter leurs fruits.,positif,gestion_dechets,positif_04,gestion_dechets_01,test,synthetique,12
+nlp_0521,Je suis agréablement surpris par les résultats concernant la collecte du verre dans les commerces.,positif,gestion_dechets,positif_05,gestion_dechets_12,train,synthetique,15
+nlp_0065,"On pourrait espérer mieux pour la surveillance de l'air autour des écoles, la situation me déçoit.",negatif,qualite_air,negatif_11,qualite_air_08,train,synthetique,16
+nlp_0015,"Franchement, les difficultés concernant la surveillance de l'air autour des écoles me découragent.",negatif,qualite_air,negatif_14,qualite_air_08,train,synthetique,13
+nlp_0157,Le bilan concernant le suivi des particules fines me laisse une impression négative.,negatif,prevision_pm25,negatif_07,prevision_pm25_01,train,synthetique,13
+nlp_0041,Il y a encore trop de problèmes liés à la comparaison des stations de mesure.,negatif,qualite_air,negatif_03,qualite_air_14,train,synthetique,15
+nlp_0493,Je trouve les initiatives concernant le traitement des déchets ménagers rassurantes.,positif,gestion_dechets,positif_12,gestion_dechets_04,train,synthetique,11
+nlp_0380,Les observations concernant la surveillance des épisodes de particules ont été ajoutées au tableau de suivi.,neutre,prevision_pm25,neutre_01,prevision_pm25_03,train,synthetique,16
+nlp_0188,Je suis déçu par les résultats concernant le contrôle des prévisions à Gucheng.,negatif,prevision_pm25,negatif_00,prevision_pm25_11,train,synthetique,13
+nlp_0764,Je trouve que la situation concernant le suivi des pics de concentration s'améliore nettement.,positif,prevision_pm25,positif_02,prevision_pm25_08,val,synthetique,14
+nlp_0217,Un nouveau relevé concernant la ventilation des espaces de travail a été enregistré aujourd'hui.,neutre,qualite_air,neutre_08,qualite_air_03,train,synthetique,14
+nlp_0792,"Malgré les efforts annoncés pour la collecte des cartons, je ne vois pas d'amélioration.",negatif,gestion_dechets,negatif_08,gestion_dechets_01,test,synthetique,14
+nlp_0053,Je regrette le manque de progrès concernant les relevés de CO près du boulevard.,negatif,qualite_air,negatif_16,qualite_air_00,train,synthetique,14
+nlp_0338,Le tableau contient plusieurs observations concernant le traitement des déchets ménagers.,neutre,gestion_dechets,neutre_12,gestion_dechets_04,train,synthetique,11
+nlp_0749,Je trouve que la situation concernant la récupération des emballages usagés s'améliore nettement.,positif,gestion_dechets,positif_02,gestion_dechets_07,val,synthetique,13
+nlp_0720,Le rapport indique la période étudiée concernant la comparaison des prévisions avec les mesures.,neutre,prevision_pm25,neutre_10,prevision_pm25_04,val,synthetique,14
+nlp_0725,C'est une bonne nouvelle de constater ces progrès concernant le relevé de température et d'humidité.,positif,qualite_air,positif_03,qualite_air_10,val,synthetique,15
+nlp_0296,Le graphique présente les informations disponibles concernant la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_07,gestion_dechets_12,train,synthetique,14
+nlp_0702,Le rapport indique la période étudiée concernant le rangement des bacs de tri.,neutre,gestion_dechets,neutre_10,gestion_dechets_03,val,synthetique,13
+nlp_0252,La synthèse hebdomadaire mentionne la ventilation des espaces de travail.,neutre,qualite_air,neutre_05,qualite_air_03,train,synthetique,10
+nlp_0727,Les progrès constatés concernant les relevés à proximité du trafic méritent d'être salués.,positif,qualite_air,positif_11,qualite_air_13,val,synthetique,13
+nlp_0462,On voit une vraie amélioration concernant la ventilation des espaces de travail depuis le début du suivi.,positif,qualite_air,positif_10,qualite_air_03,train,synthetique,17
+nlp_0456,Les résultats concernant la comparaison des stations de mesure sont vraiment encourageants.,positif,qualite_air,positif_01,qualite_air_14,train,synthetique,12
+nlp_0897,Les efforts engagés pour la comparaison du modèle avec la dernière mesure me semblent fructueux.,positif,prevision_pm25,positif_16,prevision_pm25_14,test,synthetique,15
+nlp_0270,Le tableau contient plusieurs observations concernant la surveillance de l'air autour des écoles.,neutre,qualite_air,neutre_12,qualite_air_08,train,synthetique,13
+nlp_0202,"On pourrait espérer mieux pour le suivi des particules fines, la situation me déçoit.",negatif,prevision_pm25,negatif_11,prevision_pm25_01,train,synthetique,14
+nlp_0162,Les problèmes observés concernant le suivi des particules fines ne semblent pas se résoudre.,negatif,prevision_pm25,negatif_12,prevision_pm25_01,train,synthetique,14
+nlp_0556,Je suis satisfait de la progression observée concernant la collecte du verre dans les commerces.,positif,gestion_dechets,positif_18,gestion_dechets_12,train,synthetique,15
+nlp_0730,Les progrès constatés concernant le relevé de température et d'humidité méritent d'être salués.,positif,qualite_air,positif_11,qualite_air_10,val,synthetique,13
+nlp_0402,Le document du jour présente des informations concernant le suivi des particules fines.,neutre,prevision_pm25,neutre_00,prevision_pm25_01,train,synthetique,13
+nlp_0703,Le rapport indique la période étudiée concernant le ramassage des déchets dans le quartier.,neutre,gestion_dechets,neutre_10,gestion_dechets_08,val,synthetique,14
+nlp_0477,Enfin des avancées concrètes concernant la ventilation des espaces de travail.,positif,qualite_air,positif_14,qualite_air_03,train,synthetique,11
+nlp_0772,Je ne trouve pas que les résultats concernant le suivi de la pollution aux heures de pointe soient convaincants.,negatif,qualite_air,negatif_13,qualite_air_07,test,synthetique,19
+nlp_0106,"J'espérais une amélioration de la situation pour la collecte du verre dans les commerces, mais ce n'est pas le cas.",negatif,gestion_dechets,negatif_19,gestion_dechets_12,train,synthetique,20
+nlp_0566,Je trouve plutôt satisfaisante l'évolution concernant la prévision horaire du PM2.5.,positif,prevision_pm25,positif_07,prevision_pm25_00,train,synthetique,11
+nlp_0390,Les informations concernant la surveillance des épisodes de particules sont regroupées dans un fichier.,neutre,prevision_pm25,neutre_11,prevision_pm25_03,train,synthetique,14
+nlp_0002,Le dernier bilan concernant la ventilation des espaces de travail est plutôt alarmant.,negatif,qualite_air,negatif_15,qualite_air_03,train,synthetique,13
+nlp_0840,On a recensé les éléments disponibles concernant la collecte des canettes en métal.,neutre,gestion_dechets,neutre_17,gestion_dechets_05,test,synthetique,13
+nlp_0562,Je trouve les initiatives concernant le suivi des particules fines rassurantes.,positif,prevision_pm25,positif_12,prevision_pm25_01,train,synthetique,11
+nlp_0081,"Franchement, les difficultés concernant la collecte du verre dans les commerces me découragent.",negatif,gestion_dechets,negatif_14,gestion_dechets_12,train,synthetique,13
+nlp_0206,La situation concernant la prévision horaire du PM2.5 me paraît loin d'être acceptable.,negatif,prevision_pm25,negatif_18,prevision_pm25_00,train,synthetique,13
+nlp_0035,"À mon avis, les difficultés concernant la surveillance de l'air autour des écoles deviennent inquiétantes.",negatif,qualite_air,negatif_06,qualite_air_08,train,synthetique,15
+nlp_0776,"Malgré les efforts annoncés pour la qualité de l'air dans le quartier, je ne vois pas d'amélioration.",negatif,qualite_air,negatif_08,qualite_air_01,test,synthetique,17
+nlp_0509,Les résultats concernant la séparation des déchets à la source sont meilleurs que je ne l'espérais.,positif,gestion_dechets,positif_13,gestion_dechets_13,train,synthetique,16
+nlp_0428,Je trouve plutôt satisfaisante l'évolution concernant les relevés de CO près du boulevard.,positif,qualite_air,positif_07,qualite_air_00,train,synthetique,13
+nlp_0455,Je suis agréablement surpris par les résultats concernant la surveillance de l'air autour des écoles.,positif,qualite_air,positif_05,qualite_air_08,train,synthetique,15
+nlp_0367,Le graphique présente les informations disponibles concernant le suivi des particules fines.,neutre,prevision_pm25,neutre_07,prevision_pm25_01,train,synthetique,12
+nlp_0092,Les problèmes observés concernant la gestion des emballages en plastique ne semblent pas se résoudre.,negatif,gestion_dechets,negatif_12,gestion_dechets_02,train,synthetique,15
+nlp_0340,Le tableau contient plusieurs observations concernant le suivi des objets mal triés.,neutre,gestion_dechets,neutre_12,gestion_dechets_09,train,synthetique,12
+nlp_0565,Je trouve les initiatives concernant la surveillance des épisodes de particules rassurantes.,positif,prevision_pm25,positif_12,prevision_pm25_03,train,synthetique,12
+nlp_0346,Une réunion est prévue pour discuter des informations concernant la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_02,gestion_dechets_12,train,synthetique,16
+nlp_0777,"Malgré les efforts annoncés pour le suivi de la pollution aux heures de pointe, je ne vois pas d'amélioration.",negatif,qualite_air,negatif_08,qualite_air_07,test,synthetique,19
+nlp_0242,Le suivi concernant la ventilation des espaces de travail est effectué à intervalles réguliers.,neutre,qualite_air,neutre_06,qualite_air_03,train,synthetique,14
+nlp_0014,"Franchement, les difficultés concernant le suivi des capteurs urbains me découragent.",negatif,qualite_air,negatif_14,qualite_air_02,train,synthetique,11
+nlp_0316,Les informations concernant la collecte du verre dans les commerces sont regroupées dans un fichier.,neutre,gestion_dechets,neutre_11,gestion_dechets_12,train,synthetique,15
+nlp_0601,On voit une vraie amélioration concernant la prévision horaire du PM2.5 depuis le début du suivi.,positif,prevision_pm25,positif_10,prevision_pm25_00,train,synthetique,16
+nlp_0388,Les informations concernant le contrôle des prévisions à Gucheng sont regroupées dans un fichier.,neutre,prevision_pm25,neutre_11,prevision_pm25_11,train,synthetique,14
+nlp_0274,L'analyse concernant le suivi des capteurs urbains est présentée sans conclusion dans ce document.,neutre,qualite_air,neutre_19,qualite_air_02,train,synthetique,14
+nlp_0167,C'est dommage que les progrès concernant le suivi des particules fines soient aussi limités.,negatif,prevision_pm25,negatif_10,prevision_pm25_01,train,synthetique,14
+nlp_0841,Le compte rendu comporte une section concernant le bulletin de prévision des particules.,neutre,prevision_pm25,neutre_03,prevision_pm25_09,test,synthetique,13
+nlp_0893,Les efforts concernant le suivi des erreurs de prévision semblent enfin porter leurs fruits.,positif,prevision_pm25,positif_04,prevision_pm25_05,test,synthetique,14
+nlp_0647,Ce que je constate concernant le rangement des bacs de tri ne me rassure pas.,negatif,gestion_dechets,negatif_02,gestion_dechets_03,val,synthetique,15
+nlp_0819,Je note les informations disponibles concernant le bulletin local sur l'air.,neutre,qualite_air,neutre_13,qualite_air_05,test,synthetique,11
+nlp_0485,Je suis plutôt optimiste après ce bilan concernant la surveillance de l'air autour des écoles.,positif,qualite_air,positif_15,qualite_air_08,train,synthetique,15
+nlp_0881,Les efforts engagés pour le classement des matériaux recyclables me semblent fructueux.,positif,gestion_dechets,positif_16,gestion_dechets_11,test,synthetique,12
+nlp_0505,Le dernier bilan concernant le suivi des objets mal triés me donne de l'espoir.,positif,gestion_dechets,positif_06,gestion_dechets_09,train,synthetique,14
+nlp_0832,Je note les informations disponibles concernant la collecte des cartons.,neutre,gestion_dechets,neutre_13,gestion_dechets_01,test,synthetique,10
+nlp_0244,Le suivi concernant le suivi des capteurs urbains est effectué à intervalles réguliers.,neutre,qualite_air,neutre_06,qualite_air_02,train,synthetique,13
+nlp_0567,Je trouve plutôt satisfaisante l'évolution concernant le suivi des particules fines.,positif,prevision_pm25,positif_07,prevision_pm25_01,train,synthetique,11
+nlp_0563,Je trouve les initiatives concernant le contrôle des prévisions à Gucheng rassurantes.,positif,prevision_pm25,positif_12,prevision_pm25_11,train,synthetique,12
+nlp_0687,Le rapport indique la période étudiée concernant les relevés à proximité du trafic.,neutre,qualite_air,neutre_10,qualite_air_13,val,synthetique,13
+nlp_0190,Je suis déçu par les résultats concernant la surveillance des épisodes de particules.,negatif,prevision_pm25,negatif_00,prevision_pm25_03,train,synthetique,13
+nlp_0783,La situation reste préoccupante quand on aborde le tri des bouteilles en verre.,negatif,gestion_dechets,negatif_01,gestion_dechets_00,test,synthetique,13
+nlp_0700,La présentation comprend un point concernant le fonctionnement des points de collecte.,neutre,gestion_dechets,neutre_16,gestion_dechets_14,val,synthetique,12
+nlp_0476,Enfin des avancées concrètes concernant la comparaison des stations de mesure.,positif,qualite_air,positif_14,qualite_air_14,train,synthetique,11
+nlp_0682,La présentation comprend un point concernant les relevés à proximité du trafic.,neutre,qualite_air,neutre_16,qualite_air_13,val,synthetique,12
+nlp_0511,"Il reste du travail concernant la collecte du verre dans les commerces, mais les avancées sont appréciables.",positif,gestion_dechets,positif_08,gestion_dechets_12,train,synthetique,17
+nlp_0059,Je ne suis pas satisfait de la situation concernant le suivi des capteurs urbains.,negatif,qualite_air,negatif_05,qualite_air_02,train,synthetique,14
+nlp_0475,Le bilan concernant la surveillance de l'air autour des écoles est prometteur malgré les difficultés restantes.,positif,qualite_air,positif_19,qualite_air_08,train,synthetique,16
+nlp_0561,Je trouve les initiatives concernant la prévision horaire du PM2.5 rassurantes.,positif,prevision_pm25,positif_12,prevision_pm25_00,train,synthetique,11
+nlp_0857,Je suis content des progrès réalisés concernant le suivi de la pollution aux heures de pointe.,positif,qualite_air,positif_00,qualite_air_07,test,synthetique,16
+nlp_0748,Je trouve que la situation concernant le ramassage des déchets dans le quartier s'améliore nettement.,positif,gestion_dechets,positif_02,gestion_dechets_08,val,synthetique,15
+nlp_0253,La synthèse hebdomadaire mentionne les relevés de CO près du boulevard.,neutre,qualite_air,neutre_05,qualite_air_00,train,synthetique,11
+nlp_0022,Les problèmes observés concernant la ventilation des espaces de travail ne semblent pas se résoudre.,negatif,qualite_air,negatif_12,qualite_air_03,train,synthetique,15
+nlp_0314,Le suivi concernant la séparation des déchets à la source est effectué à intervalles réguliers.,neutre,gestion_dechets,neutre_06,gestion_dechets_13,train,synthetique,15
+nlp_0460,Les résultats concernant la surveillance de l'air autour des écoles sont vraiment encourageants.,positif,qualite_air,positif_01,qualite_air_08,train,synthetique,13
+nlp_0161,Les problèmes observés concernant la prévision horaire du PM2.5 ne semblent pas se résoudre.,negatif,prevision_pm25,negatif_12,prevision_pm25_00,train,synthetique,14
+nlp_0277,Une réunion est prévue pour discuter des informations concernant la ventilation des espaces de travail.,neutre,qualite_air,neutre_02,qualite_air_03,train,synthetique,15
+nlp_0192,Je regrette le manque de progrès concernant le suivi des particules fines.,negatif,prevision_pm25,negatif_16,prevision_pm25_01,train,synthetique,12
+nlp_0386,Les informations concernant la prévision horaire du PM2.5 sont regroupées dans un fichier.,neutre,prevision_pm25,neutre_11,prevision_pm25_00,train,synthetique,13
+nlp_0806,"Malgré les efforts annoncés pour le bulletin de prévision des particules, je ne vois pas d'amélioration.",negatif,prevision_pm25,negatif_08,prevision_pm25_09,test,synthetique,16
+nlp_0414,L'analyse concernant le graphique des concentrations prévues est présentée sans conclusion dans ce document.,neutre,prevision_pm25,neutre_19,prevision_pm25_02,train,synthetique,14
+nlp_0492,Je trouve les initiatives concernant la gestion des emballages en plastique rassurantes.,positif,gestion_dechets,positif_12,gestion_dechets_02,train,synthetique,12
+nlp_0344,L'analyse concernant la séparation des déchets à la source est présentée sans conclusion dans ce document.,neutre,gestion_dechets,neutre_19,gestion_dechets_13,train,synthetique,16
+nlp_0770,La situation reste préoccupante quand on aborde le suivi des variations de CO.,negatif,qualite_air,negatif_01,qualite_air_12,test,synthetique,13
+nlp_0309,Les observations concernant la séparation des déchets à la source ont été ajoutées au tableau de suivi.,neutre,gestion_dechets,neutre_01,gestion_dechets_13,train,synthetique,17
+nlp_0662,Ce que je constate concernant le suivi des variations horaires de PM2.5 ne me rassure pas.,negatif,prevision_pm25,negatif_02,prevision_pm25_12,val,synthetique,16
+nlp_0131,"On pourrait espérer mieux pour la collecte du verre dans les commerces, la situation me déçoit.",negatif,gestion_dechets,negatif_11,gestion_dechets_12,train,synthetique,16
+nlp_0664,Ce que je constate concernant le suivi des pics de concentration ne me rassure pas.,negatif,prevision_pm25,negatif_02,prevision_pm25_08,val,synthetique,15
+nlp_0872,Je suis content des progrès réalisés concernant la collecte des cartons.,positif,gestion_dechets,positif_00,gestion_dechets_01,test,synthetique,11
+nlp_0100,C'est dommage que les progrès concernant le suivi des objets mal triés soient aussi limités.,negatif,gestion_dechets,negatif_10,gestion_dechets_09,train,synthetique,15
+nlp_0373,Ces données sont utilisées pour documenter le contrôle des prévisions à Gucheng.,neutre,prevision_pm25,neutre_04,prevision_pm25_11,train,synthetique,12
+nlp_0088,Le bilan concernant le traitement des déchets ménagers me laisse une impression négative.,negatif,gestion_dechets,negatif_07,gestion_dechets_04,train,synthetique,13
+nlp_0459,Les résultats concernant le suivi des capteurs urbains sont vraiment encourageants.,positif,qualite_air,positif_01,qualite_air_02,train,synthetique,11
+nlp_0331,Le document du jour présente des informations concernant la collecte du verre dans les commerces.,neutre,gestion_dechets,neutre_00,gestion_dechets_12,train,synthetique,15
+nlp_0215,Les données concernant la surveillance de l'air autour des écoles seront examinées lors de la prochaine séance.,neutre,qualite_air,neutre_18,qualite_air_08,train,synthetique,17
+nlp_0467,Le changement observé concernant la ventilation des espaces de travail me paraît utile et positif.,positif,qualite_air,positif_09,qualite_air_03,train,synthetique,15
+nlp_0122,Je regrette le manque de progrès concernant la gestion des emballages en plastique.,negatif,gestion_dechets,negatif_16,gestion_dechets_02,train,synthetique,13
+nlp_0615,Le bilan concernant la surveillance des épisodes de particules est prometteur malgré les difficultés restantes.,positif,prevision_pm25,positif_19,prevision_pm25_03,train,synthetique,15
+nlp_0021,Les problèmes observés concernant la comparaison des stations de mesure ne semblent pas se résoudre.,negatif,qualite_air,negatif_12,qualite_air_14,train,synthetique,15
+nlp_0701,Le rapport indique la période étudiée concernant la sensibilisation au tri des déchets.,neutre,gestion_dechets,neutre_10,gestion_dechets_10,val,synthetique,13
+nlp_0072,Le dernier bilan concernant la gestion des emballages en plastique est plutôt alarmant.,negatif,gestion_dechets,negatif_15,gestion_dechets_02,train,synthetique,13
+nlp_0107,"J'espérais une amélioration de la situation pour la gestion des emballages en plastique, mais ce n'est pas le cas.",negatif,gestion_dechets,negatif_19,gestion_dechets_02,train,synthetique,19
+nlp_0271,L'analyse concernant la comparaison des stations de mesure est présentée sans conclusion dans ce document.,neutre,qualite_air,neutre_19,qualite_air_14,train,synthetique,15
+nlp_0861,Les efforts concernant la qualité de l'air dans le quartier semblent enfin porter leurs fruits.,positif,qualite_air,positif_04,qualite_air_01,test,synthetique,15
+nlp_0436,Les résultats concernant la comparaison des stations de mesure sont meilleurs que je ne l'espérais.,positif,qualite_air,positif_13,qualite_air_14,train,synthetique,15
+nlp_0103,"À mon avis, les difficultés concernant le traitement des déchets ménagers deviennent inquiétantes.",negatif,gestion_dechets,negatif_06,gestion_dechets_04,train,synthetique,13

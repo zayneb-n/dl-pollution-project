@@ -1,0 +1,4 @@
+split,effectif,textes_uniques,longueurs_moyennes,formulations,situations,proportion
+train,630,630,13.957142857142857,42,15,0.7
+val,135,135,13.933333333333334,9,15,0.15
+test,135,135,13.866666666666667,9,15,0.15
